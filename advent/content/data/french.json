@@ -1,0 +1,435 @@
+{
+  "sentence_prompt": "Remettez les mots dans l'ordre pour former une phrase.",
+  "levels": {
+    "1": {
+      "choices": [
+        {
+          "prompt": "Complétez : ___ sapin est décoré.",
+          "answer": "Le",
+          "others": ["La", "Les", "Une"],
+          "hint": "On dit « un sapin ».",
+          "why": "« Sapin » est masculin singulier : le sapin."
+        },
+        {
+          "prompt": "Complétez : ___ étoiles brillent.",
+          "answer": "Les",
+          "others": ["Le", "La", "Une"],
+          "hint": "Il y en a plusieurs.",
+          "why": "« Étoiles » est au pluriel : les étoiles."
+        },
+        {
+          "prompt": "Quel mot commence par le même son que « cadeau » ?",
+          "answer": "carotte",
+          "others": ["cerise", "girafe", "chat"],
+          "hint": "Dites « ca-deau » à voix haute.",
+          "why": "« Cadeau » et « carotte » commencent par le son « ca »."
+        },
+        {
+          "prompt": "Quel mot rime avec « lutin » ?",
+          "answer": "sapin",
+          "others": ["lune", "hiver", "cloche"],
+          "hint": "Écoutez la fin du mot : « in ».",
+          "why": "« Lutin » et « sapin » finissent par le son « in »."
+        },
+        {
+          "prompt": "Combien de syllabes entend-on dans « chocolat » ?",
+          "answer": "3",
+          "others": ["1", "2", "4"],
+          "hint": "Frappez dans vos mains : cho-co-lat.",
+          "why": "Cho-co-lat : trois syllabes."
+        },
+        {
+          "prompt": "Quel est le contraire de « froid » ?",
+          "answer": "chaud",
+          "others": ["blanc", "gelé", "petit"],
+          "hint": "Pensez au chocolat devant la cheminée.",
+          "why": "Le contraire de « froid » est « chaud »."
+        },
+        {
+          "prompt": "Quel signe termine une question ?",
+          "answer": "?",
+          "others": [".", "!", ","],
+          "hint": "Il ressemble à une oreille.",
+          "why": "Une question se termine par un point d'interrogation."
+        },
+        {
+          "prompt": "Quel mot est bien écrit ?",
+          "answer": "maison",
+          "others": ["mézon", "maizon", "méson"],
+          "hint": "Le son « è » s'écrit ici « ai ».",
+          "why": "On écrit « maison »."
+        },
+        {
+          "prompt": "Complétez : Le renne ___ dans la neige.",
+          "answer": "court",
+          "others": ["courir", "courent", "couru"],
+          "hint": "Il n'y a qu'un seul renne.",
+          "why": "Le renne court."
+        }
+      ],
+      "letters": [
+        {
+          "word": "lune",
+          "clue": "elle brille la nuit"
+        },
+        {
+          "word": "luge",
+          "clue": "on glisse dessus dans la neige"
+        },
+        {
+          "word": "ours",
+          "clue": "il dort tout l'hiver"
+        },
+        {
+          "word": "nez",
+          "clue": "celui du bonhomme de neige est une carotte"
+        }
+      ],
+      "sentences": ["Le lutin porte un cadeau.", "La neige tombe sur le toit.", "Mon chat dort sous le sapin."]
+    },
+    "2": {
+      "choices": [
+        {
+          "prompt": "Quel est le pluriel de « un cadeau » ?",
+          "answer": "des cadeaux",
+          "others": ["des cadeaus", "des cadeau", "des cadeaues"],
+          "hint": "Les mots en « eau » ont un pluriel particulier.",
+          "why": "Les noms en « eau » prennent un x : des cadeaux."
+        },
+        {
+          "prompt": "Quel est le pluriel de « un cheval » ?",
+          "answer": "des chevaux",
+          "others": ["des chevals", "des cheval", "des chevaus"],
+          "hint": "« al » change au pluriel.",
+          "why": "Un cheval, des chevaux."
+        },
+        {
+          "prompt": "Quel est le féminin de « blanc » ?",
+          "answer": "blanche",
+          "others": ["blance", "blanque", "blancs"],
+          "hint": "Pensez à la neige : elle est…",
+          "why": "Un manteau blanc, une neige blanche."
+        },
+        {
+          "prompt": "Complétez : Nous ___ des biscuits.",
+          "answer": "mangeons",
+          "others": ["mangons", "mangez", "mangent"],
+          "hint": "Il faut garder le son « j ».",
+          "why": "On garde le « e » devant « ons » : nous mangeons."
+        },
+        {
+          "prompt": "Complétez : Les enfants ___ la porte.",
+          "answer": "ouvrent",
+          "others": ["ouvre", "ouvres", "ouvrez"],
+          "hint": "Remplacez par « ils ».",
+          "why": "Ils ouvrent : la terminaison est « ent »."
+        },
+        {
+          "prompt": "Quel mot est un verbe ?",
+          "answer": "décorer",
+          "others": ["décoration", "joli", "sapin"],
+          "hint": "Un verbe dit ce que l'on fait.",
+          "why": "« Décorer » est une action."
+        },
+        {
+          "prompt": "Quel mot vient en premier dans le dictionnaire ?",
+          "answer": "boule",
+          "others": ["cadeau", "étoile", "neige"],
+          "hint": "Récitez l'alphabet.",
+          "why": "B vient avant C, É et N."
+        },
+        {
+          "prompt": "Quel est le contraire de « monter » ?",
+          "answer": "descendre",
+          "others": ["grimper", "marcher", "sauter"],
+          "hint": "Pensez à la cheminée.",
+          "why": "Le contraire de « monter » est « descendre »."
+        },
+        {
+          "prompt": "Quel mot est bien écrit ?",
+          "answer": "une guirlande",
+          "others": ["une girlande", "une guirlende", "une guirelande"],
+          "hint": "Devant « i », le son « gu » a besoin d'un u.",
+          "why": "On écrit « guirlande »."
+        }
+      ],
+      "letters": [
+        {
+          "word": "neige",
+          "clue": "elle tombe en flocons"
+        },
+        {
+          "word": "renne",
+          "clue": "il tire le traîneau"
+        },
+        {
+          "word": "sapin",
+          "clue": "on le décore en décembre"
+        }
+      ],
+      "sentences": [
+        "Les lutins préparent les jouets dans l'atelier.",
+        "Un bonhomme de neige sourit devant la maison.",
+        "Ce soir nous allumons les bougies."
+      ]
+    },
+    "3": {
+      "choices": [
+        {
+          "prompt": "Complétez : Le lutin ___ perdu son bonnet.",
+          "answer": "a",
+          "others": ["à", "as", "ont"],
+          "hint": "Essayez de remplacer par « avait ».",
+          "why": "On peut dire « avait perdu » : c'est le verbe avoir, « a »."
+        },
+        {
+          "prompt": "Complétez : Nous allons ___ la patinoire.",
+          "answer": "à",
+          "others": ["a", "as", "ha"],
+          "hint": "« Avait » ne convient pas ici.",
+          "why": "On ne peut pas dire « avait la patinoire » : on écrit « à »."
+        },
+        {
+          "prompt": "Complétez : Les flocons ___ légers.",
+          "answer": "sont",
+          "others": ["son", "sons", "ont"],
+          "hint": "Essayez de remplacer par « étaient ».",
+          "why": "On peut dire « étaient légers » : c'est le verbe être, « sont »."
+        },
+        {
+          "prompt": "Complétez : Elle met ___ écharpe.",
+          "answer": "son",
+          "others": ["sont", "sons", "sa"],
+          "hint": "Est-ce l'écharpe de quelqu'un ?",
+          "why": "« Son » indique à qui est l'écharpe. Devant une voyelle, « sa » devient « son »."
+        },
+        {
+          "prompt": "Quelle est la nature du mot « joyeux » dans « un lutin joyeux » ?",
+          "answer": "adjectif",
+          "others": ["nom", "verbe", "déterminant"],
+          "hint": "Il décrit le lutin.",
+          "why": "« Joyeux » qualifie le nom « lutin » : c'est un adjectif."
+        },
+        {
+          "prompt": "Quel est le sujet dans « Chaque soir, les enfants ouvrent une case » ?",
+          "answer": "les enfants",
+          "others": ["chaque soir", "une case", "ouvrent"],
+          "hint": "Qui est-ce qui ouvre ?",
+          "why": "Ce sont les enfants qui ouvrent."
+        },
+        {
+          "prompt": "Complétez : Demain, nous ___ un gâteau.",
+          "answer": "ferons",
+          "others": ["faisons", "faisions", "avons fait"],
+          "hint": "« Demain » indique le futur.",
+          "why": "Futur du verbe faire : nous ferons."
+        },
+        {
+          "prompt": "Quel est le féminin de « neveu » ?",
+          "answer": "nièce",
+          "others": ["neveuse", "cousine", "nevelle"],
+          "hint": "C'est la fille de votre frère ou de votre sœur.",
+          "why": "Un neveu, une nièce."
+        },
+        {
+          "prompt": "Quel mot est un synonyme de « content » ?",
+          "answer": "heureux",
+          "others": ["triste", "fatigué", "rapide"],
+          "hint": "Un synonyme a presque le même sens.",
+          "why": "« Content » et « heureux » ont un sens proche."
+        }
+      ],
+      "letters": [
+        {
+          "word": "étoile",
+          "clue": "elle brille en haut du sapin"
+        },
+        {
+          "word": "bonnet",
+          "clue": "il tient chaud à la tête"
+        },
+        {
+          "word": "bougie",
+          "clue": "elle éclaire avec une petite flamme"
+        }
+      ],
+      "sentences": [
+        "Le traîneau glisse doucement sur la neige fraîche.",
+        "Hier soir la famille a décoré le grand sapin.",
+        "Pendant la nuit les étoiles guident les voyageurs."
+      ]
+    },
+    "4": {
+      "choices": [
+        {
+          "prompt": "Complétez : Autrefois, les enfants ___ une orange à Noël.",
+          "answer": "recevaient",
+          "others": ["reçoivent", "recevront", "recevait"],
+          "hint": "« Autrefois » : c'est une habitude du passé.",
+          "why": "Imparfait, troisième personne du pluriel : ils recevaient."
+        },
+        {
+          "prompt": "Complétez : ___ biscuits sont délicieux, goûtez-les !",
+          "answer": "Ces",
+          "others": ["Ses", "C'est", "S'est"],
+          "hint": "On montre les biscuits.",
+          "why": "« Ces » sert à montrer : ces biscuits-là."
+        },
+        {
+          "prompt": "Complétez : Ils ont ouvert la boîte ___ était cachée.",
+          "answer": "qui",
+          "others": ["que", "dont", "où"],
+          "hint": "Qu'est-ce qui était caché ?",
+          "why": "« Qui » remplace « la boîte », sujet de « était cachée »."
+        },
+        {
+          "prompt": "Quel est le complément d'objet direct dans « Le facteur apporte une lettre » ?",
+          "answer": "une lettre",
+          "others": ["le facteur", "apporte", "une"],
+          "hint": "Le facteur apporte quoi ?",
+          "why": "Il apporte quoi ? Une lettre."
+        },
+        {
+          "prompt": "Complétez : Les cloches se sont ___ à sonner.",
+          "answer": "mises",
+          "others": ["mis", "mise", "mit"],
+          "hint": "Accordez avec « les cloches ».",
+          "why": "Avec « être », on accorde avec le sujet : féminin pluriel, « mises »."
+        },
+        {
+          "prompt": "Que veut dire le préfixe « re » dans « redécorer » ?",
+          "answer": "de nouveau",
+          "others": ["avant", "contre", "sans"],
+          "hint": "Pensez à « refaire ».",
+          "why": "« Redécorer », c'est décorer de nouveau."
+        },
+        {
+          "prompt": "Quel mot est de la même famille que « neige » ?",
+          "answer": "enneigé",
+          "others": ["nager", "neuf", "glacé"],
+          "hint": "Cherchez le même radical.",
+          "why": "« Enneigé » contient le radical « neig »."
+        },
+        {
+          "prompt": "Complétez : Prenez votre manteau ___ votre écharpe.",
+          "answer": "et",
+          "others": ["est", "ai", "es"],
+          "hint": "Essayez « et aussi ».",
+          "why": "On peut dire « et aussi » : on écrit « et »."
+        },
+        {
+          "prompt": "À quel temps est conjugué « nous chanterons » ?",
+          "answer": "futur simple",
+          "others": ["présent", "imparfait", "passé composé"],
+          "hint": "L'action est-elle déjà faite ?",
+          "why": "La terminaison « rons » indique le futur."
+        }
+      ],
+      "letters": [
+        {
+          "word": "traîneau",
+          "clue": "il glisse derrière les rennes"
+        },
+        {
+          "word": "cheminée",
+          "clue": "on y fait du feu"
+        },
+        {
+          "word": "guirlande",
+          "clue": "elle clignote autour du sapin"
+        }
+      ],
+      "sentences": [
+        "Quand la nuit tombe les fenêtres du village s'illuminent.",
+        "La boulangère prépare une bûche au chocolat pour ses voisins.",
+        "Malgré le froid les enfants construisent un immense igloo."
+      ]
+    },
+    "5": {
+      "choices": [
+        {
+          "prompt": "Complétez : Soudain, le traîneau ___ dans le ciel.",
+          "answer": "s'éleva",
+          "others": ["s'élevait", "s'élèvera", "s'éleve"],
+          "hint": "L'action est soudaine, dans un récit au passé.",
+          "why": "Le passé simple exprime une action soudaine : il s'éleva."
+        },
+        {
+          "prompt": "Complétez : Les lettres que j'ai ___ sont arrivées.",
+          "answer": "écrites",
+          "others": ["écrit", "écrits", "écrite"],
+          "hint": "Le complément « que » est placé avant.",
+          "why": "Avec « avoir », on accorde avec le complément placé avant : les lettres, écrites."
+        },
+        {
+          "prompt": "Complétez : Si j'avais des ailes, je ___ jusqu'au pôle Nord.",
+          "answer": "volerais",
+          "others": ["volerai", "volais", "vole"],
+          "hint": "« Si » + imparfait appelle le conditionnel.",
+          "why": "Si j'avais…, je volerais : conditionnel présent."
+        },
+        {
+          "prompt": "Complétez : ___ la première fois que je vois un renne.",
+          "answer": "C'est",
+          "others": ["S'est", "Ces", "Ses"],
+          "hint": "Essayez « cela est ».",
+          "why": "On peut dire « cela est » : on écrit « c'est »."
+        },
+        {
+          "prompt": "Quelle figure de style y a-t-il dans « La neige est un manteau blanc » ?",
+          "answer": "une métaphore",
+          "others": ["une comparaison", "une question", "une rime"],
+          "hint": "Y a-t-il le mot « comme » ?",
+          "why": "L'image est faite sans mot de comparaison : c'est une métaphore."
+        },
+        {
+          "prompt": "Quelle phrase est à la voix passive ?",
+          "answer": "Le sapin est décoré par les enfants.",
+          "others": ["Les enfants décorent le sapin.", "Les enfants ont décoré le sapin.", "Le sapin brille."],
+          "hint": "Le sujet subit l'action.",
+          "why": "Le sapin ne fait pas l'action : elle est faite par les enfants."
+        },
+        {
+          "prompt": "Quel mot est un adverbe ?",
+          "answer": "joyeusement",
+          "others": ["joyeux", "joie", "réjouir"],
+          "hint": "Beaucoup d'adverbes finissent de la même façon.",
+          "why": "« Joyeusement » précise la manière : c'est un adverbe."
+        },
+        {
+          "prompt": "Que signifie « être sur son trente et un » ?",
+          "answer": "porter ses plus beaux habits",
+          "others": ["être en retard", "avoir 31 ans", "être fatigué"],
+          "hint": "Pensez au soir du réveillon.",
+          "why": "L'expression veut dire « être très bien habillé »."
+        },
+        {
+          "prompt": "Complétez : ___ il neige, nous sortirons.",
+          "answer": "Même si",
+          "others": ["Parce que", "Afin que", "Pour que"],
+          "hint": "La neige n'empêche pas la sortie.",
+          "why": "« Même si » exprime une opposition."
+        }
+      ],
+      "letters": [
+        {
+          "word": "réveillon",
+          "clue": "repas de la veille de Noël"
+        },
+        {
+          "word": "scintiller",
+          "clue": "briller comme une étoile"
+        },
+        {
+          "word": "hémisphère",
+          "clue": "moitié du globe terrestre"
+        }
+      ],
+      "sentences": [
+        "Bien que la tempête approche le traîneau poursuit sa route.",
+        "Les flocons que le vent emporte dessinent des arabesques légères.",
+        "Dès que minuit sonna toute la maison se réveilla."
+      ]
+    }
+  }
+}

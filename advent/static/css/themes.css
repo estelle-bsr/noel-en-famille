@@ -1,0 +1,86 @@
+/*
+ * Board of each theme, chosen by a data-theme attribute. The films have their own colours in scenery.js.
+ */
+
+/* ========== Classic theme ========== */
+
+:root {
+  --board-top: var(--night);
+  --board-bottom: var(--plum);
+  --door-background: var(--dark-plum);
+  --door-border: solid;
+  --door-radius: var(--radius-small);
+  --door-number-inset: 6px auto auto 6px;
+}
+
+/* ========== Pirates ========== */
+
+[data-theme='pirates'] {
+  --board-top: #06222f;
+  --board-bottom: #1f6f78;
+  --door-background: #0f3a47;
+  --door-border: dashed;
+  --door-radius: var(--radius-small);
+}
+
+/* ========== Small creatures ========== */
+
+[data-theme='creatures'] {
+  --board-top: #1b1445;
+  --board-bottom: #4b7f6b;
+  --door-background: #33285e;
+  --door-border: solid;
+  --door-radius: 28px;
+}
+
+/* ========== Kingdom of snow ========== */
+
+[data-theme='kingdom'] {
+  --board-top: #1a1d52;
+  --board-bottom: #7072ba;
+  --door-background: #33366f;
+  --door-border: solid;
+  --door-radius: 60px 60px var(--radius-small) var(--radius-small);
+  --door-number-inset: auto auto 4px 6px;
+}
+
+/* ========== Puppies ========== */
+
+[data-theme='puppies'] {
+  --board-top: #2a1a2e;
+  --board-bottom: #8f4630;
+  --door-background: #54302c;
+  --door-border: dotted;
+  --door-radius: 22px;
+}
+
+/* ========== Heroes ========== */
+
+[data-theme='heroes'] {
+  --board-top: #0f0a33;
+  --board-bottom: #6a2a8c;
+  --door-background: #2a1c66;
+  --door-border: solid;
+  --door-radius: 2px 26px;
+}
+
+/* ========== Enchanted forest ========== */
+
+[data-theme='enchantedForest'] {
+  --board-top: #0c2420;
+  --board-bottom: #3f6b4a;
+  --door-background: #1d3f34;
+  --door-border: solid;
+  --door-radius: 30px 6px;
+}
+
+/* ========== Nativity ========== */
+
+[data-theme='nativity'] {
+  --board-top: #0b1035;
+  --board-bottom: #7a5a3c;
+  --door-background: #22285a;
+  --door-border: solid;
+  --door-radius: 60px 60px 4px 4px;
+  --door-number-inset: auto auto 4px 6px;
+}

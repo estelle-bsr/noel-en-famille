@@ -1,0 +1,20 @@
+<div id="parent-gate" class="panel parent-gate" hidden>
+  <h1>Espace des parents</h1>
+  <form id="gate-form">
+    <label for="gate-code">Code à 4 chiffres</label>
+    <input id="gate-code" type="password" inputmode="numeric" maxlength="4" autocomplete="off" aria-describedby="gate-error" required>
+    <p id="gate-error" class="error" role="alert"></p>
+    <button class="button primary">Ouvrir</button>
+  </form>
+  <details>
+    <summary>Code oublié ?</summary>
+    <form id="recovery-form">
+      <label for="recovery-code">Code de secours, affiché lors du choix du code</label>
+      <input id="recovery-code" maxlength="12" autocomplete="off" placeholder="ABCD-EF23" aria-describedby="recovery-error" required>
+      <p id="recovery-error" class="error" role="alert"></p>
+      <button class="button">Réinitialiser le code</button>
+    </form>
+    <p class="muted">Vous n'avez plus le code de secours ? Vous pouvez supprimer le code avec tous les cadeaux et budgets notés. Les calendriers des enfants sont conservés.</p>
+    <button id="recovery-erase" type="button" class="button danger">Supprimer le code, les cadeaux et les budgets</button>
+  </details>
+</div>

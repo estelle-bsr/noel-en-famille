@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+node_modules/
+.ruff_cache/
+build/
+dist/
+site/
+local-data/
+.idea/
+.vscode/
+.DS_Store

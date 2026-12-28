@@ -1,0 +1,734 @@
+{
+  "1": {
+    "title": "L’étoile éteinte",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "village",
+        "actors": [
+          {
+            "name": "darkTree",
+            "x": 640,
+            "y": 600,
+            "scale": 1.5,
+            "motion": "still"
+          },
+          {
+            "name": "elf",
+            "x": 380,
+            "y": 600,
+            "scale": 1.0,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Ce soir, au village, le grand sapin attend Noël.",
+          "Mais son étoile ne brille plus ! Flocon le lutin est bien embêté.",
+          "« {name}, chaque exercice réussi lui rendra une étincelle. M’aideras-tu ? »"
+        ]
+      }
+    ]
+  },
+  "2": {
+    "title": "Une lettre pour toi",
+    "melody": "tree",
+    "shots": [
+      {
+        "backdrop": "workshop",
+        "actors": [
+          {
+            "name": "elf",
+            "x": 420,
+            "y": 600,
+            "scale": 1.1,
+            "motion": "bob"
+          },
+          {
+            "name": "letter",
+            "x": 760,
+            "y": 560,
+            "scale": 1.3,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "À l’atelier, une lettre dorée vient d’arriver.",
+          "Elle porte un nom écrit à l’encre brillante : {name}.",
+          "« Suis les étincelles », dit la lettre. L’aventure commence !"
+        ]
+      }
+    ]
+  },
+  "3": {
+    "title": "Le hibou messager",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "forest",
+        "actors": [
+          {
+            "name": "owl",
+            "x": 820,
+            "y": 380,
+            "scale": 1.2,
+            "motion": "float"
+          },
+          {
+            "name": "elf",
+            "x": 440,
+            "y": 600,
+            "scale": 1.0,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Dans la forêt, un hibou connaît toutes les étoiles.",
+          "« Une étincelle dort près du ruisseau gelé », souffle-t-il.",
+          "Merci, hibou ! Flocon met son bonnet et file."
+        ]
+      }
+    ]
+  },
+  "4": {
+    "title": "Le bonhomme de neige",
+    "melody": "jingle",
+    "shots": [
+      {
+        "backdrop": "village",
+        "actors": [
+          {
+            "name": "snowman",
+            "x": 760,
+            "y": 600,
+            "scale": 1.2,
+            "motion": "sway"
+          },
+          {
+            "name": "elf",
+            "x": 430,
+            "y": 600,
+            "scale": 1.0,
+            "motion": "hop"
+          }
+        ],
+        "captions": [
+          "Qui garde le chemin ? Un bonhomme de neige très poli.",
+          "Il cachait une étincelle sous son chapeau.",
+          "« Elle est pour {name} ! » dit-il en saluant."
+        ]
+      }
+    ]
+  },
+  "5": {
+    "title": "Le renard curieux",
+    "melody": "tree",
+    "shots": [
+      {
+        "backdrop": "forest",
+        "actors": [
+          {
+            "name": "fox",
+            "x": 780,
+            "y": 610,
+            "scale": 1.3,
+            "motion": "bob"
+          },
+          {
+            "name": "lantern",
+            "x": 470,
+            "y": 600,
+            "scale": 1.1,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Un renard s’approche de la lanterne.",
+          "Il pose mille questions, car il adore apprendre.",
+          "À chaque réponse, la flamme grandit un peu."
+        ]
+      }
+    ]
+  },
+  "6": {
+    "title": "La nuit de la Saint-Nicolas",
+    "melody": "wish",
+    "shots": [
+      {
+        "backdrop": "market",
+        "actors": [
+          {
+            "name": "gingerbread",
+            "x": 430,
+            "y": 610,
+            "scale": 1.2,
+            "motion": "hop"
+          },
+          {
+            "name": "elf",
+            "x": 860,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Au marché, l’air sent la cannelle et la mandarine.",
+          "Un petit pain d’épices saute de son étal.",
+          "Il offre une étincelle au parfum de miel."
+        ]
+      }
+    ]
+  },
+  "7": {
+    "title": "Le train des jouets",
+    "melody": "jingle",
+    "shots": [
+      {
+        "backdrop": "northPole",
+        "actors": [
+          {
+            "name": "train",
+            "x": 640,
+            "y": 610,
+            "scale": 1.5,
+            "motion": "cross"
+          }
+        ],
+        "captions": [
+          "Tchou ! Le train du pôle Nord est à l’heure.",
+          "Dans ses wagons : des cadeaux et des {items}.",
+          "Le chauffeur fait un signe : « Bon voyage, {name} ! »"
+        ]
+      }
+    ]
+  },
+  "8": {
+    "title": "La glissade des manchots",
+    "melody": "wish",
+    "shots": [
+      {
+        "backdrop": "northPole",
+        "actors": [
+          {
+            "name": "penguin",
+            "x": 420,
+            "y": 610,
+            "scale": 1.1,
+            "motion": "hop"
+          },
+          {
+            "name": "penguin",
+            "x": 640,
+            "y": 620,
+            "scale": 1.3,
+            "motion": "hop"
+          },
+          {
+            "name": "penguin",
+            "x": 870,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "hop"
+          }
+        ],
+        "captions": [
+          "Des manchots en visite ont traversé la Terre entière.",
+          "Ils ont apporté une étincelle de glace, venue du Sud.",
+          "Et maintenant, tout le monde danse !"
+        ]
+      }
+    ]
+  },
+  "9": {
+    "title": "L’ours et la berceuse",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "northPole",
+        "actors": [
+          {
+            "name": "bear",
+            "x": 700,
+            "y": 610,
+            "scale": 1.3,
+            "motion": "sway"
+          },
+          {
+            "name": "elf",
+            "x": 380,
+            "y": 610,
+            "scale": 0.9,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Un ours blanc n’arrive pas à dormir.",
+          "Flocon lui chante une berceuse, tout doucement.",
+          "L’ours sourit et lui confie l’étincelle de ses rêves."
+        ]
+      }
+    ]
+  },
+  "10": {
+    "title": "L’atelier en fête",
+    "melody": "jingle",
+    "shots": [
+      {
+        "backdrop": "workshop",
+        "actors": [
+          {
+            "name": "elf",
+            "x": 380,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "hop"
+          },
+          {
+            "name": "elf",
+            "x": 600,
+            "y": 620,
+            "scale": 1.15,
+            "motion": "hop"
+          },
+          {
+            "name": "gift",
+            "x": 850,
+            "y": 610,
+            "scale": 1.2,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "À l’atelier, tout le monde applaudit {name}.",
+          "Les lutins emballent, collent et rient.",
+          "Tiens, ce paquet cache peut-être des {items}…"
+        ]
+      }
+    ]
+  },
+  "11": {
+    "title": "Le premier vol",
+    "melody": "wish",
+    "shots": [
+      {
+        "backdrop": "clouds",
+        "actors": [
+          {
+            "name": "reindeer",
+            "x": 640,
+            "y": 440,
+            "scale": 1.3,
+            "motion": "float"
+          },
+          {
+            "name": "owl",
+            "x": 1010,
+            "y": 320,
+            "scale": 0.8,
+            "motion": "float"
+          }
+        ],
+        "captions": [
+          "Pour la première fois, le jeune renne quitte le sol.",
+          "Il a eu peur, puis il a essayé encore, et encore.",
+          "Se tromper, c’est apprendre à voler !"
+        ]
+      }
+    ]
+  },
+  "12": {
+    "title": "La lanterne du sentier",
+    "melody": "tree",
+    "shots": [
+      {
+        "backdrop": "forest",
+        "actors": [
+          {
+            "name": "lantern",
+            "x": 520,
+            "y": 610,
+            "scale": 1.4,
+            "motion": "still"
+          },
+          {
+            "name": "elf",
+            "x": 800,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "bob"
+          },
+          {
+            "name": "owl",
+            "x": 980,
+            "y": 330,
+            "scale": 0.8,
+            "motion": "float"
+          }
+        ],
+        "captions": [
+          "La nuit est tombée sur le sentier.",
+          "Une lanterne suffit pour retrouver son chemin.",
+          "Nous sommes à la moitié du voyage, {name} !"
+        ]
+      }
+    ]
+  },
+  "13": {
+    "title": "La fête de la lumière",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "market",
+        "actors": [
+          {
+            "name": "lantern",
+            "x": 330,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "elf",
+            "x": 470,
+            "y": 610,
+            "scale": 0.9,
+            "motion": "bob"
+          },
+          {
+            "name": "lantern",
+            "x": 900,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Le 13 décembre, en Suède, on défile avec des bougies.",
+          "C’est la Sainte-Lucie, la fête de la lumière.",
+          "Au marché, chaque lanterne prête un peu de la sienne."
+        ]
+      }
+    ]
+  },
+  "14": {
+    "title": "Le secret du sapin",
+    "melody": "tree",
+    "shots": [
+      {
+        "backdrop": "forest",
+        "actors": [
+          {
+            "name": "tree",
+            "x": 700,
+            "y": 620,
+            "scale": 1.5,
+            "motion": "sway"
+          },
+          {
+            "name": "fox",
+            "x": 400,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Le plus vieux sapin de la forêt murmure un secret.",
+          "« Chaque année, un cercle de plus grandit dans mon tronc. »",
+          "Comme lui, tu grandis un peu chaque jour."
+        ]
+      }
+    ]
+  },
+  "15": {
+    "title": "La recette magique",
+    "melody": "wish",
+    "shots": [
+      {
+        "backdrop": "workshop",
+        "actors": [
+          {
+            "name": "gingerbread",
+            "x": 420,
+            "y": 610,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "gingerbread",
+            "x": 660,
+            "y": 620,
+            "scale": 1.4,
+            "motion": "hop"
+          },
+          {
+            "name": "elf",
+            "x": 900,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Farine, miel, épices : les lutins pèsent tout avec soin.",
+          "Une bonne recette, c’est un peu de calcul.",
+          "Et le dernier biscuit est réservé à {name}."
+        ]
+      }
+    ]
+  },
+  "16": {
+    "title": "Courrier du bout du monde",
+    "melody": "jingle",
+    "shots": [
+      {
+        "backdrop": "clouds",
+        "actors": [
+          {
+            "name": "letter",
+            "x": 440,
+            "y": 420,
+            "scale": 1.1,
+            "motion": "float"
+          },
+          {
+            "name": "owl",
+            "x": 760,
+            "y": 420,
+            "scale": 1.1,
+            "motion": "float"
+          }
+        ],
+        "captions": [
+          "Le hibou traverse les nuages avec le courrier.",
+          "Merry Christmas, Feliz Navidad, Frohe Weihnachten !",
+          "Noël se dit de mille façons, avec le même sourire."
+        ]
+      }
+    ]
+  },
+  "17": {
+    "title": "Le grand bonhomme",
+    "melody": "tree",
+    "shots": [
+      {
+        "backdrop": "village",
+        "actors": [
+          {
+            "name": "snowman",
+            "x": 480,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "bob"
+          },
+          {
+            "name": "snowman",
+            "x": 740,
+            "y": 620,
+            "scale": 1.4,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Les enfants du village ont travaillé ensemble.",
+          "À plusieurs, on roule de bien plus grosses boules de neige !",
+          "Voici le plus grand bonhomme de l’hiver."
+        ]
+      }
+    ]
+  },
+  "18": {
+    "title": "Une ombre dans le ciel",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "village",
+        "actors": [
+          {
+            "name": "sleigh",
+            "x": 640,
+            "y": 250,
+            "scale": 1.0,
+            "motion": "cross"
+          }
+        ],
+        "captions": [
+          "Chut ! Quelque chose passe devant la lune.",
+          "C’est le traîneau, sorti pour un dernier essai.",
+          "L’as-tu vu, {name} ? Garde bien le secret."
+        ]
+      }
+    ]
+  },
+  "19": {
+    "title": "Le retour du renard",
+    "melody": "jingle",
+    "shots": [
+      {
+        "backdrop": "northPole",
+        "actors": [
+          {
+            "name": "fox",
+            "x": 440,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "hop"
+          },
+          {
+            "name": "penguin",
+            "x": 680,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "hop"
+          },
+          {
+            "name": "bear",
+            "x": 940,
+            "y": 620,
+            "scale": 1.0,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Le renard a rejoint ses nouveaux amis au pôle.",
+          "Il leur raconte tout ce que {name} a déjà appris.",
+          "L’ours n’en revient pas : que d’étincelles !"
+        ]
+      }
+    ]
+  },
+  "20": {
+    "title": "Le wagon mystère",
+    "melody": "wish",
+    "shots": [
+      {
+        "backdrop": "workshop",
+        "actors": [
+          {
+            "name": "train",
+            "x": 620,
+            "y": 620,
+            "scale": 1.3,
+            "motion": "float"
+          },
+          {
+            "name": "elf",
+            "x": 1010,
+            "y": 610,
+            "scale": 0.9,
+            "motion": "hop"
+          }
+        ],
+        "captions": [
+          "Le train entre dans l’atelier avec un wagon mystère.",
+          "On y entend comme un bruit de {items}…",
+          "Pas question de regarder : encore quelques jours !"
+        ]
+      }
+    ]
+  },
+  "21": {
+    "title": "La plus longue nuit",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "forest",
+        "actors": [
+          {
+            "name": "owl",
+            "x": 420,
+            "y": 380,
+            "scale": 1.0,
+            "motion": "float"
+          },
+          {
+            "name": "star",
+            "x": 850,
+            "y": 220,
+            "scale": 1.0,
+            "motion": "sway"
+          },
+          {
+            "name": "fox",
+            "x": 700,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Voici l’hiver, et la plus longue nuit de l’année.",
+          "À partir de maintenant, les jours vont s’allonger.",
+          "Là-haut, l’étoile recommence à scintiller."
+        ]
+      }
+    ]
+  },
+  "22": {
+    "title": "Les bagages du traîneau",
+    "melody": "jingle",
+    "shots": [
+      {
+        "backdrop": "northPole",
+        "actors": [
+          {
+            "name": "gift",
+            "x": 330,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "bob"
+          },
+          {
+            "name": "sleigh",
+            "x": 730,
+            "y": 620,
+            "scale": 1.3,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "On charge le traîneau, sans rien oublier.",
+          "Tout en haut, un paquet au nom de {name}.",
+          "Le renne vérifie la liste deux fois."
+        ]
+      }
+    ]
+  },
+  "23": {
+    "title": "La veille du grand jour",
+    "melody": "tree",
+    "shots": [
+      {
+        "backdrop": "livingRoom",
+        "actors": [
+          {
+            "name": "tree",
+            "x": 1090,
+            "y": 560,
+            "scale": 1.2,
+            "motion": "still"
+          },
+          {
+            "name": "elf",
+            "x": 520,
+            "y": 600,
+            "scale": 1.1,
+            "motion": "bob"
+          },
+          {
+            "name": "star",
+            "x": 640,
+            "y": 200,
+            "scale": 0.8,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "La maison est prête et le feu crépite.",
+          "Il ne manque plus qu’une seule étincelle.",
+          "Demain, quelqu’un viendra te remercier, {name}…"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "sentence_prompt": "Remettez les mots dans l'ordre pour former une phrase en anglais.",
+  "levels": {
+    "1": {
+      "vocabulary": [
+        ["rouge", "red"],
+        ["vert", "green"],
+        ["bleu", "blue"],
+        ["un chat", "a cat"],
+        ["un chien", "a dog"],
+        ["une étoile", "a star"],
+        ["un arbre", "a tree"],
+        ["une balle", "a ball"],
+        ["la neige", "snow"],
+        ["trois", "three"],
+        ["bonjour", "hello"],
+        ["merci", "thank you"]
+      ],
+      "letters": [
+        {
+          "word": "red",
+          "clue": "rouge, en anglais"
+        },
+        {
+          "word": "star",
+          "clue": "étoile, en anglais"
+        },
+        {
+          "word": "snow",
+          "clue": "neige, en anglais"
+        }
+      ],
+      "sentences": ["I am happy.", "I like red.", "It is a cat."]
+    },
+    "2": {
+      "vocabulary": [
+        ["un cadeau", "a present"],
+        ["une cloche", "a bell"],
+        ["l'hiver", "winter"],
+        ["un chapeau", "a hat"],
+        ["une maison", "a house"],
+        ["un ours", "a bear"],
+        ["une pomme", "an apple"],
+        ["ma sœur", "my sister"],
+        ["mon frère", "my brother"],
+        ["dix", "ten"],
+        ["jaune", "yellow"],
+        ["un livre", "a book"]
+      ],
+      "letters": [
+        {
+          "word": "bell",
+          "clue": "cloche, en anglais"
+        },
+        {
+          "word": "bear",
+          "clue": "ours, en anglais"
+        },
+        {
+          "word": "house",
+          "clue": "maison, en anglais"
+        }
+      ],
+      "sentences": ["I have a red hat.", "The bear is big.", "My sister likes snow."]
+    },
+    "3": {
+      "vocabulary": [
+        ["un renne", "a reindeer"],
+        ["un bonhomme de neige", "a snowman"],
+        ["une bougie", "a candle"],
+        ["une écharpe", "a scarf"],
+        ["des gants", "gloves"],
+        ["une chaussette", "a sock"],
+        ["décembre", "December"],
+        ["un jouet", "a toy"],
+        ["une cheminée", "a chimney"],
+        ["froid", "cold"],
+        ["mercredi", "Wednesday"],
+        ["vingt", "twenty"]
+      ],
+      "letters": [
+        {
+          "word": "candle",
+          "clue": "bougie, en anglais"
+        },
+        {
+          "word": "scarf",
+          "clue": "écharpe, en anglais"
+        },
+        {
+          "word": "winter",
+          "clue": "hiver, en anglais"
+        }
+      ],
+      "sentences": ["The snowman has a long scarf.", "There are ten candles on the cake.", "Can you see the star?"]
+    },
+    "4": {
+      "vocabulary": [
+        ["un traîneau", "a sleigh"],
+        ["un lutin", "an elf"],
+        ["le pain d'épices", "gingerbread"],
+        ["la veille de Noël", "Christmas Eve"],
+        ["partager", "to share"],
+        ["chanter", "to sing"],
+        ["emballer", "to wrap"],
+        ["un voisin", "a neighbour"],
+        ["heureux", "happy"],
+        ["demain", "tomorrow"],
+        ["la cuisine", "the kitchen"],
+        ["une carte de vœux", "a greeting card"]
+      ],
+      "choices": [
+        {
+          "prompt": "Complétez : She ___ hot chocolate.",
+          "answer": "likes",
+          "others": ["like", "liking", "to like"],
+          "hint": "Avec « she », le verbe change.",
+          "why": "À la troisième personne, on ajoute un s : she likes."
+        },
+        {
+          "prompt": "Complétez : There ___ three elves in the workshop.",
+          "answer": "are",
+          "others": ["is", "am", "be"],
+          "hint": "Il y a plusieurs lutins.",
+          "why": "Au pluriel : there are."
+        }
+      ],
+      "letters": [
+        {
+          "word": "sleigh",
+          "clue": "traîneau, en anglais"
+        },
+        {
+          "word": "singing",
+          "clue": "en train de chanter, en anglais"
+        }
+      ],
+      "sentences": ["The elves are wrapping the presents.", "We sing songs on Christmas Eve."]
+    },
+    "5": {
+      "vocabulary": [
+        ["un flocon de neige", "a snowflake"],
+        ["généreux", "generous"],
+        ["une tradition", "a tradition"],
+        ["se souvenir", "to remember"],
+        ["un voyage", "a journey"],
+        ["briller", "to shine"],
+        ["le nord", "the north"],
+        ["un souhait", "a wish"],
+        ["ensemble", "together"],
+        ["invisible", "invisible"],
+        ["tôt", "early"],
+        ["un paysage", "a landscape"]
+      ],
+      "choices": [
+        {
+          "prompt": "Complétez : Yesterday, we ___ a snowman.",
+          "answer": "made",
+          "others": ["make", "makes", "making"],
+          "hint": "« Yesterday » veut dire « hier ».",
+          "why": "Le prétérit de « make » est « made »."
+        },
+        {
+          "prompt": "Complétez : It is ___ than last year.",
+          "answer": "colder",
+          "others": ["cold", "coldest", "more cold"],
+          "hint": "On compare deux années.",
+          "why": "Pour comparer, on ajoute « er » : colder."
+        },
+        {
+          "prompt": "Que signifie « Merry Christmas » ?",
+          "answer": "Joyeux Noël",
+          "others": ["Bonne année", "Bonne nuit", "Bon voyage"],
+          "hint": "On le dit le 25 décembre.",
+          "why": "« Merry Christmas » veut dire « Joyeux Noël »."
+        }
+      ],
+      "letters": [
+        {
+          "word": "snowflake",
+          "clue": "flocon de neige, en anglais"
+        },
+        {
+          "word": "together",
+          "clue": "ensemble, en anglais"
+        }
+      ],
+      "sentences": ["We went to the mountains last winter.", "They will open their presents tomorrow morning."]
+    }
+  }
+}

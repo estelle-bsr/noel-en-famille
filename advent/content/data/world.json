@@ -1,0 +1,549 @@
+{
+  "levels": {
+    "1": {
+      "choices": [
+        {
+          "prompt": "Combien y a-t-il de saisons dans l'année ?",
+          "answer": "4",
+          "others": ["2", "3", "12"],
+          "hint": "Printemps, été…",
+          "why": "Printemps, été, automne et hiver."
+        },
+        {
+          "prompt": "Quel est le dernier mois de l'année ?",
+          "answer": "décembre",
+          "others": ["janvier", "novembre", "juin"],
+          "hint": "C'est le mois de Noël.",
+          "why": "Décembre est le douzième et dernier mois."
+        },
+        {
+          "prompt": "De quoi est faite la neige ?",
+          "answer": "d'eau gelée",
+          "others": ["de sucre", "de coton", "de sable"],
+          "hint": "Que devient-elle quand elle fond ?",
+          "why": "La neige est formée de cristaux de glace, donc d'eau."
+        },
+        {
+          "prompt": "Quel animal hiberne ?",
+          "answer": "le hérisson",
+          "others": ["le chien", "la vache", "le cheval"],
+          "hint": "Il a des piquants.",
+          "why": "Le hérisson dort tout l'hiver."
+        },
+        {
+          "prompt": "Combien de jours y a-t-il dans une semaine ?",
+          "answer": "7",
+          "others": ["5", "10", "12"],
+          "hint": "Comptez de lundi à dimanche.",
+          "why": "Une semaine compte sept jours."
+        },
+        {
+          "prompt": "Avec quoi sent-on l'odeur des biscuits ?",
+          "answer": "le nez",
+          "others": ["les oreilles", "les yeux", "les mains"],
+          "hint": "C'est l'odorat.",
+          "why": "Le nez est l'organe de l'odorat."
+        },
+        {
+          "prompt": "Quel arbre garde ses feuilles vertes en hiver ?",
+          "answer": "le sapin",
+          "others": ["le chêne", "le pommier", "le marronnier"],
+          "hint": "On le décore à Noël.",
+          "why": "Les aiguilles du sapin restent vertes toute l'année."
+        },
+        {
+          "prompt": "Qu'est-ce qui nous éclaire pendant la journée ?",
+          "answer": "le Soleil",
+          "others": ["la Lune", "les nuages", "les étoiles filantes"],
+          "hint": "Il est très chaud.",
+          "why": "Le Soleil nous donne lumière et chaleur."
+        },
+        {
+          "prompt": "Combien de pattes a une araignée ?",
+          "answer": "8",
+          "others": ["4", "6", "10"],
+          "hint": "Plus qu'un insecte.",
+          "why": "Une araignée a huit pattes, un insecte en a six."
+        },
+        {
+          "prompt": "Quel animal pond des œufs ?",
+          "answer": "la poule",
+          "others": ["le lapin", "la vache", "le chat"],
+          "hint": "Elle a des plumes.",
+          "why": "La poule est un oiseau : elle pond des œufs."
+        },
+        {
+          "prompt": "Où vit le poisson ?",
+          "answer": "dans l'eau",
+          "others": ["dans un nid", "sous la terre", "dans un arbre"],
+          "hint": "Il a des nageoires.",
+          "why": "Le poisson respire dans l'eau grâce à ses branchies."
+        },
+        {
+          "prompt": "Quel est le petit de la vache ?",
+          "answer": "le veau",
+          "others": ["l'agneau", "le poulain", "le chaton"],
+          "hint": "Il boit du lait.",
+          "why": "Le petit de la vache est le veau."
+        },
+        {
+          "prompt": "Que faut-il faire avant de manger ?",
+          "answer": "se laver les mains",
+          "others": ["courir", "dormir", "mettre un manteau"],
+          "hint": "C'est une question de propreté.",
+          "why": "Se laver les mains enlève les microbes."
+        },
+        {
+          "prompt": "De quelle couleur est le feu quand les piétons peuvent traverser ?",
+          "answer": "vert",
+          "others": ["rouge", "orange", "bleu"],
+          "hint": "Le petit bonhomme marche.",
+          "why": "On traverse au vert, en regardant des deux côtés."
+        },
+        {
+          "prompt": "Quel aliment vient du lait ?",
+          "answer": "le fromage",
+          "others": ["le pain", "la pomme", "le riz"],
+          "hint": "Il y en a beaucoup en France.",
+          "why": "Le fromage est fabriqué avec du lait."
+        }
+      ]
+    },
+    "2": {
+      "choices": [
+        {
+          "prompt": "Quelle est la capitale de la France ?",
+          "answer": "Paris",
+          "others": ["Lyon", "Marseille", "Bordeaux"],
+          "hint": "La tour Eiffel s'y trouve.",
+          "why": "Paris est la capitale de la France."
+        },
+        {
+          "prompt": "À quelle température l'eau gèle-t-elle ?",
+          "answer": "0 °C",
+          "others": ["10 °C", "50 °C", "100 °C"],
+          "hint": "C'est le repère du thermomètre.",
+          "why": "L'eau devient de la glace à 0 °C."
+        },
+        {
+          "prompt": "Quelle planète habitons-nous ?",
+          "answer": "la Terre",
+          "others": ["Mars", "la Lune", "Jupiter"],
+          "hint": "On l'appelle la planète bleue.",
+          "why": "Nous habitons la Terre."
+        },
+        {
+          "prompt": "Combien y a-t-il d'heures dans une journée ?",
+          "answer": "24",
+          "others": ["12", "20", "60"],
+          "hint": "Une fois et encore une fois le tour de l'horloge.",
+          "why": "Un jour dure 24 heures."
+        },
+        {
+          "prompt": "De quel côté se lève le Soleil ?",
+          "answer": "à l'est",
+          "others": ["à l'ouest", "au nord", "au sud"],
+          "hint": "C'est le côté opposé à l'ouest.",
+          "why": "Le Soleil se lève à l'est et se couche à l'ouest."
+        },
+        {
+          "prompt": "Que devient l'eau quand on la fait bouillir ?",
+          "answer": "de la vapeur",
+          "others": ["de la glace", "du sel", "de l'huile"],
+          "hint": "Regardez au-dessus de la casserole.",
+          "why": "L'eau liquide se transforme en vapeur."
+        },
+        {
+          "prompt": "Quel animal est un mammifère ?",
+          "answer": "la baleine",
+          "others": ["la truite", "le pigeon", "la grenouille"],
+          "hint": "Il allaite ses petits.",
+          "why": "La baleine vit dans l'eau mais allaite ses petits."
+        },
+        {
+          "prompt": "Que mange un animal herbivore ?",
+          "answer": "des plantes",
+          "others": ["de la viande", "des insectes", "des poissons"],
+          "hint": "Pensez au mot « herbe ».",
+          "why": "Un herbivore se nourrit de plantes."
+        },
+        {
+          "prompt": "De quoi une graine a-t-elle besoin pour germer ?",
+          "answer": "d'eau",
+          "others": ["de musique", "de sel", "de peinture"],
+          "hint": "On arrose les plantes.",
+          "why": "Une graine a besoin d'eau et de chaleur."
+        },
+        {
+          "prompt": "Quel jour fête-t-on le Nouvel An en France ?",
+          "answer": "le 1er janvier",
+          "others": ["le 25 décembre", "le 14 juillet", "le 1er mai"],
+          "hint": "C'est le premier jour de l'année.",
+          "why": "L'année commence le 1er janvier."
+        },
+        {
+          "prompt": "Quel organe pompe le sang ?",
+          "answer": "le cœur",
+          "others": ["le foie", "l'estomac", "le cerveau"],
+          "hint": "On le sent battre.",
+          "why": "Le cœur fait circuler le sang dans tout le corps."
+        },
+        {
+          "prompt": "Où vit le manchot ?",
+          "answer": "dans l'hémisphère Sud",
+          "others": ["au pôle Nord", "en France", "dans le désert du Sahara"],
+          "hint": "L'ours polaire, lui, vit au nord.",
+          "why": "Les manchots vivent dans l'hémisphère Sud, par exemple en Antarctique."
+        },
+        {
+          "prompt": "Dans quelle poubelle jette-t-on une boîte en carton ?",
+          "answer": "celle du recyclage",
+          "others": ["celle des restes de repas", "celle du verre", "aucune"],
+          "hint": "Le carton peut servir à nouveau.",
+          "why": "Le carton se recycle."
+        },
+        {
+          "prompt": "Combien de dents de lait a un enfant ?",
+          "answer": "20",
+          "others": ["10", "32", "40"],
+          "hint": "Moins qu'un adulte, qui en a jusqu'à 32.",
+          "why": "Un enfant a vingt dents de lait."
+        },
+        {
+          "prompt": "Quelle fête française a lieu le 14 juillet ?",
+          "answer": "la fête nationale",
+          "others": ["Noël", "la fête de la musique", "Pâques"],
+          "hint": "Il y a souvent un feu d'artifice.",
+          "why": "Le 14 juillet est la fête nationale."
+        }
+      ]
+    },
+    "3": {
+      "choices": [
+        {
+          "prompt": "Quel est le plus grand continent ?",
+          "answer": "l'Asie",
+          "others": ["l'Europe", "l'Afrique", "l'Océanie"],
+          "hint": "La Chine et l'Inde s'y trouvent.",
+          "why": "L'Asie est le plus vaste des continents."
+        },
+        {
+          "prompt": "Quel océan sépare la France de l'Amérique ?",
+          "answer": "l'océan Atlantique",
+          "others": ["l'océan Indien", "l'océan Pacifique", "l'océan Arctique"],
+          "hint": "Il borde la Bretagne.",
+          "why": "L'Atlantique se trouve entre l'Europe et l'Amérique."
+        },
+        {
+          "prompt": "Quelle est la plus haute montagne des Alpes ?",
+          "answer": "le mont Blanc",
+          "others": ["le mont Ventoux", "le puy de Dôme", "le Vignemale"],
+          "hint": "Sa couleur est dans son nom.",
+          "why": "Le mont Blanc dépasse 4 800 mètres."
+        },
+        {
+          "prompt": "Combien de temps met la Terre pour faire le tour du Soleil ?",
+          "answer": "un an",
+          "others": ["un jour", "un mois", "une semaine"],
+          "hint": "C'est le temps entre deux anniversaires.",
+          "why": "La Terre tourne autour du Soleil en un an environ."
+        },
+        {
+          "prompt": "Dans quel pays se trouve la Laponie, terre des rennes ?",
+          "answer": "en Finlande",
+          "others": ["en Italie", "au Brésil", "en Égypte"],
+          "hint": "C'est un pays très au nord.",
+          "why": "La Laponie s'étend sur le nord de la Finlande, et aussi de la Suède et de la Norvège."
+        },
+        {
+          "prompt": "Quel agrume d'hiver offre-t-on souvent à la Saint-Nicolas ?",
+          "answer": "une mandarine",
+          "others": ["une noix de coco", "une pastèque", "une banane"],
+          "hint": "Il est petit, orange, et s'épluche facilement.",
+          "why": "La mandarine est un fruit d'hiver, traditionnel à la Saint-Nicolas."
+        },
+        {
+          "prompt": "Quel gaz respirons-nous pour vivre ?",
+          "answer": "l'oxygène",
+          "others": ["l'hélium", "le butane", "l'hydrogène"],
+          "hint": "Les plantes en produisent.",
+          "why": "Notre corps utilise l'oxygène de l'air."
+        },
+        {
+          "prompt": "Quel est l'état de la glace ?",
+          "answer": "solide",
+          "others": ["liquide", "gazeux", "invisible"],
+          "hint": "On peut la tenir dans la main.",
+          "why": "La glace est de l'eau à l'état solide."
+        },
+        {
+          "prompt": "Comment appelle-t-on un animal qui mange de tout ?",
+          "answer": "un omnivore",
+          "others": ["un carnivore", "un herbivore", "un insectivore"],
+          "hint": "« Omni » veut dire « tout ».",
+          "why": "Un omnivore mange des plantes et des animaux."
+        },
+        {
+          "prompt": "Quel fleuve traverse Paris ?",
+          "answer": "la Seine",
+          "others": ["le Rhône", "la Loire", "la Garonne"],
+          "hint": "Il se jette dans la Manche.",
+          "why": "La Seine traverse Paris."
+        },
+        {
+          "prompt": "Combien d'os compte environ le corps d'un adulte ?",
+          "answer": "206",
+          "others": ["20", "1 000", "50"],
+          "hint": "Un peu plus de deux cents.",
+          "why": "Un squelette adulte compte 206 os."
+        },
+        {
+          "prompt": "Qui a peint la Joconde ?",
+          "answer": "Léonard de Vinci",
+          "others": ["Claude Monet", "Pablo Picasso", "Vincent Van Gogh"],
+          "hint": "C'était un artiste et inventeur italien.",
+          "why": "Léonard de Vinci l'a peinte au début du XVIe siècle."
+        },
+        {
+          "prompt": "Que faut-il pour qu'un circuit électrique allume une ampoule ?",
+          "answer": "qu'il soit fermé",
+          "others": ["qu'il soit ouvert", "qu'il soit mouillé", "qu'il soit froid"],
+          "hint": "Le courant doit faire un tour complet.",
+          "why": "Le courant circule seulement dans un circuit fermé."
+        },
+        {
+          "prompt": "Quel est le plus grand animal du monde ?",
+          "answer": "la baleine bleue",
+          "others": ["l'éléphant", "la girafe", "le requin blanc"],
+          "hint": "Il vit dans l'océan.",
+          "why": "La baleine bleue peut atteindre environ 30 mètres."
+        },
+        {
+          "prompt": "Quel jour l'hiver commence-t-il, en France ?",
+          "answer": "vers le 21 décembre",
+          "others": ["vers le 1er novembre", "vers le 21 mars", "vers le 31 janvier"],
+          "hint": "C'est quelques jours avant Noël.",
+          "why": "L'hiver commence au solstice, le 21 ou le 22 décembre."
+        }
+      ]
+    },
+    "4": {
+      "choices": [
+        {
+          "prompt": "Pourquoi les jours sont-ils plus courts en hiver ?",
+          "answer": "la Terre est inclinée",
+          "others": ["le Soleil s'éteint plus tôt", "la Lune cache le Soleil", "la Terre tourne plus vite"],
+          "hint": "Pensez à l'axe de la Terre.",
+          "why": "L'axe incliné de la Terre change la durée du jour selon la saison."
+        },
+        {
+          "prompt": "Quel est le point commun de tous les flocons de neige ?",
+          "answer": "ils ont en général six branches",
+          "others": ["ils sont tous identiques", "ils sont ronds", "ils sont salés"],
+          "hint": "Comptez les branches d'un dessin de flocon.",
+          "why": "Les molécules d'eau s'assemblent en cristaux à six côtés."
+        },
+        {
+          "prompt": "En Australie, en quelle saison fête-t-on Noël ?",
+          "answer": "en été",
+          "others": ["en hiver", "au printemps", "en automne"],
+          "hint": "Les saisons y sont inversées.",
+          "why": "L'Australie est dans l'hémisphère Sud : décembre y est en été."
+        },
+        {
+          "prompt": "Quel roi a fait agrandir le château de Versailles ?",
+          "answer": "Louis XIV",
+          "others": ["Clovis", "Napoléon Ier", "François Ier"],
+          "hint": "On l'appelait le Roi-Soleil.",
+          "why": "Louis XIV a transformé Versailles en immense palais."
+        },
+        {
+          "prompt": "En quelle année a commencé la Révolution française ?",
+          "answer": "1789",
+          "others": ["1515", "1914", "1492"],
+          "hint": "C'est l'année de la prise de la Bastille.",
+          "why": "La Bastille a été prise le 14 juillet 1789."
+        },
+        {
+          "prompt": "Quelle est la plus grande planète du Système solaire ?",
+          "answer": "Jupiter",
+          "others": ["Mars", "la Terre", "Vénus"],
+          "hint": "Elle porte une grande tache rouge.",
+          "why": "Jupiter est la plus grande des huit planètes."
+        },
+        {
+          "prompt": "Que font les plantes grâce à la lumière ?",
+          "answer": "la photosynthèse",
+          "others": ["l'hibernation", "la digestion", "la migration"],
+          "hint": "« Photo » veut dire « lumière ».",
+          "why": "Avec la lumière, l'eau et le gaz carbonique, les plantes fabriquent leur matière."
+        },
+        {
+          "prompt": "Quel navigateur a atteint l'Amérique en 1492 ?",
+          "answer": "Christophe Colomb",
+          "others": ["Marco Polo", "Jacques Cartier", "Vasco de Gama"],
+          "hint": "Il cherchait la route des Indes.",
+          "why": "Christophe Colomb a atteint l'Amérique en 1492."
+        },
+        {
+          "prompt": "Quelle est la capitale de l'Espagne ?",
+          "answer": "Madrid",
+          "others": ["Barcelone", "Lisbonne", "Rome"],
+          "hint": "Elle est au centre du pays.",
+          "why": "Madrid est la capitale de l'Espagne."
+        },
+        {
+          "prompt": "Quelle énergie est renouvelable ?",
+          "answer": "le vent",
+          "others": ["le pétrole", "le charbon", "le gaz naturel"],
+          "hint": "Elle ne s'épuise pas.",
+          "why": "Le vent se renouvelle sans cesse, contrairement aux énergies fossiles."
+        },
+        {
+          "prompt": "Quel musicien a composé « La Flûte enchantée » ?",
+          "answer": "Mozart",
+          "others": ["Beethoven", "Vivaldi", "Bach"],
+          "hint": "Il était un enfant prodige.",
+          "why": "Mozart a composé cet opéra en 1791."
+        },
+        {
+          "prompt": "Pourquoi met-on du sel sur les routes en hiver ?",
+          "answer": "il fait fondre la glace",
+          "others": ["il colore la route", "il nourrit les oiseaux", "il réchauffe l'air"],
+          "hint": "L'eau salée gèle moins facilement.",
+          "why": "L'eau salée gèle à une température plus basse que l'eau pure."
+        },
+        {
+          "prompt": "Comment s'appelle le changement d'une chenille en papillon ?",
+          "answer": "la métamorphose",
+          "others": ["la migration", "l'éclosion", "la pollinisation"],
+          "hint": "« Méta » évoque le changement.",
+          "why": "La chenille se transforme en chrysalide, puis en papillon."
+        },
+        {
+          "prompt": "Quelle est la tradition du 13 décembre en Suède ?",
+          "answer": "la Sainte-Lucie",
+          "others": ["Halloween", "le Carnaval", "la Chandeleur"],
+          "hint": "C'est une fête de la lumière.",
+          "why": "À la Sainte-Lucie, on défile avec des bougies."
+        },
+        {
+          "prompt": "Combien l'Union européenne compte-t-elle de pays depuis 2020 ?",
+          "answer": "27",
+          "others": ["12", "50", "28"],
+          "hint": "Un pays l'a quittée en 2020.",
+          "why": "Depuis le départ du Royaume-Uni, elle compte 27 pays."
+        }
+      ]
+    },
+    "5": {
+      "choices": [
+        {
+          "prompt": "Quel pays offre chaque année un grand sapin à la ville de Londres ?",
+          "answer": "la Norvège",
+          "others": ["le Canada", "l'Allemagne", "la Russie"],
+          "hint": "C'est un remerciement d'un pays scandinave.",
+          "why": "La Norvège remercie ainsi le Royaume-Uni pour son aide pendant la Seconde Guerre mondiale."
+        },
+        {
+          "prompt": "D'où viennent les aurores boréales ?",
+          "answer": "de particules venues du Soleil",
+          "others": ["de la lumière des villes", "de la Lune", "des volcans"],
+          "hint": "Elles sont guidées par le champ magnétique terrestre.",
+          "why": "Des particules solaires rencontrent l'atmosphère près des pôles."
+        },
+        {
+          "prompt": "Quelle loi de 1905 est importante en France ?",
+          "answer": "la séparation des Églises et de l'État",
+          "others": ["le droit de vote des femmes", "l'abolition de l'esclavage", "les congés payés"],
+          "hint": "Elle fonde la laïcité.",
+          "why": "La loi de 1905 garantit la liberté de croire ou de ne pas croire."
+        },
+        {
+          "prompt": "En quelle année les Françaises ont-elles voté pour la première fois ?",
+          "answer": "1945",
+          "others": ["1789", "1848", "1968"],
+          "hint": "Le droit leur a été accordé l'année précédente.",
+          "why": "Le droit de vote date de 1944 ; le premier vote a eu lieu en 1945."
+        },
+        {
+          "prompt": "À quelle vitesse voyage environ la lumière ?",
+          "answer": "300 000 km par seconde",
+          "others": ["300 km par heure", "1 000 km par heure", "340 m par seconde"],
+          "hint": "Rien ne va plus vite.",
+          "why": "La lumière du Soleil met environ 8 minutes à nous parvenir."
+        },
+        {
+          "prompt": "Quelle savante a reçu deux prix Nobel ?",
+          "answer": "Marie Curie",
+          "others": ["Ada Lovelace", "Simone Veil", "Rosa Parks"],
+          "hint": "Elle a étudié la radioactivité.",
+          "why": "Marie Curie a reçu les prix Nobel de physique en 1903 et de chimie en 1911."
+        },
+        {
+          "prompt": "Quel est le plus long fleuve de France ?",
+          "answer": "la Loire",
+          "others": ["la Seine", "le Rhône", "la Garonne"],
+          "hint": "Il est bordé de châteaux.",
+          "why": "La Loire mesure environ 1 000 kilomètres."
+        },
+        {
+          "prompt": "Quel gaz contribue le plus au réchauffement climatique dû aux humains ?",
+          "answer": "le dioxyde de carbone",
+          "others": ["l'oxygène", "l'azote", "l'hélium"],
+          "hint": "On l'appelle aussi CO₂.",
+          "why": "Le CO₂ vient surtout du pétrole, du charbon et du gaz brûlés."
+        },
+        {
+          "prompt": "Pourquoi un navire flotte-t-il ?",
+          "answer": "la poussée d'Archimède le soutient",
+          "others": ["il est plus lourd que l'eau", "le vent le soulève", "l'eau est salée"],
+          "hint": "Pensez à un savant grec.",
+          "why": "L'eau pousse le navire vers le haut avec une force égale au poids de l'eau déplacée."
+        },
+        {
+          "prompt": "Que célèbre-t-on le 11 novembre ?",
+          "answer": "l'armistice de 1918",
+          "others": ["la prise de la Bastille", "la fête du Travail", "la création de l'Europe"],
+          "hint": "La Première Guerre mondiale s'arrête.",
+          "why": "L'armistice du 11 novembre 1918 met fin aux combats."
+        },
+        {
+          "prompt": "Combien de planètes compte le Système solaire ?",
+          "answer": "8",
+          "others": ["7", "9", "12"],
+          "hint": "Pluton n'en fait plus partie depuis 2006.",
+          "why": "Pluton est une planète naine : il reste huit planètes."
+        },
+        {
+          "prompt": "Quel est le rôle des globules rouges ?",
+          "answer": "transporter l'oxygène",
+          "others": ["combattre les microbes", "digérer les aliments", "fabriquer les os"],
+          "hint": "Ils circulent dans le sang.",
+          "why": "Ils transportent l'oxygène des poumons vers tout le corps."
+        },
+        {
+          "prompt": "Qui a dessiné la pyramide de verre du Louvre ?",
+          "answer": "Ieoh Ming Pei",
+          "others": ["Gustave Eiffel", "Le Corbusier", "Auguste Rodin"],
+          "hint": "C'est un architecte sino-américain.",
+          "why": "La pyramide du Louvre, de Ieoh Ming Pei, a été inaugurée en 1989."
+        },
+        {
+          "prompt": "Pendant un orage lointain, que perçoit-on en premier ?",
+          "answer": "l'éclair",
+          "others": ["le tonnerre", "l'arc-en-ciel", "le vent"],
+          "hint": "Comparez la lumière et le son.",
+          "why": "La lumière est bien plus rapide que le son : on voit l'éclair avant d'entendre le tonnerre."
+        },
+        {
+          "prompt": "Quelle œuvre a écrite Charles Dickens ?",
+          "answer": "Un chant de Noël",
+          "others": ["Le Petit Prince", "Les Misérables", "Peter Pan"],
+          "hint": "Le héros est l'avare Scrooge.",
+          "why": "« Un chant de Noël » a été publié en 1843."
+        }
+      ]
+    }
+  }
+}

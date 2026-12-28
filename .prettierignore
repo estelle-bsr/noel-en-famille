@@ -1,0 +1,9 @@
+.venv
+node_modules
+build
+dist
+site
+local-data
+advent/templates
+*.md
+LICENSE

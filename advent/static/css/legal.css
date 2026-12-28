@@ -1,0 +1,15 @@
+/* Legal page. */
+
+/* ========== Text ========== */
+
+.legal {
+  max-width: 72ch;
+}
+
+.legal h2 {
+  margin-top: 28px;
+}
+
+.legal li {
+  margin-bottom: 6px;
+}

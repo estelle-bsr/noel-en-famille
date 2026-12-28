@@ -1,0 +1,183 @@
+{% extends "advent/base.html" %}
+{% block content %}
+{% include "advent/parent_gate.html" %}
+<div id="parent-content" hidden>
+  <h1>Votre famille</h1>
+  <p class="muted">Un calendrier par enfant. {% if edition == "local" %}Ces informations restent sur votre ordinateur.{% else %}Ces informations restent dans ce navigateur : elles ne sont envoyées nulle part.{% endif %}</p>
+
+  <section aria-labelledby="children-title">
+    <h2 id="children-title">Enfants</h2>
+    <div id="child-list" class="child-list"></div>
+  </section>
+
+  <form id="child-form" class="panel child-form">
+    <h2 id="child-form-title"></h2>
+    <div class="field">
+      <label for="child-name">Prénom ou surnom</label>
+      <input id="child-name" maxlength="40" autocomplete="off" required>
+    </div>
+    <div class="field">
+      <label for="child-level">Classe</label>
+      <select id="child-level">
+        <option value="1">CP</option>
+        <option value="2">CE1</option>
+        <option value="3">CE2</option>
+        <option value="4">CM1</option>
+        <option value="5">CM2</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="child-interest">Ce que l'enfant aime</label>
+      <select id="child-interest"></select>
+    </div>
+    <div class="field">
+      <label for="child-color">Couleur préférée</label>
+      <select id="child-color"></select>
+    </div>
+    <fieldset class="theme-fields">
+      <legend>Thème</legend>
+      <div class="field">
+        <label for="child-theme">Univers du calendrier</label>
+        <select id="child-theme"></select>
+        <p id="theme-help" class="muted"></p>
+      </div>
+      <canvas id="theme-preview" width="1280" height="720" role="img" aria-label="Aperçu du thème"></canvas>
+      <div id="final-message-field" class="field" hidden>
+        <label for="child-finalMessage">Message du 24, après la naissance de Jésus</label>
+        <select id="child-finalMessage">
+          <option value="santa">Par le père Noël</option>
+          <option value="family">Par votre famille, sans le père Noël</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="child-favorite">Son héros ou son univers préféré (facultatif)</label>
+        <input id="child-favorite" maxlength="40" autocomplete="off" placeholder="les robots">
+        <p class="muted">Écrivez ce que vous voulez : le père Noël le citera. Ce texte reste sur votre appareil.</p>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Le message du 24 décembre (facultatif)</legend>
+      <p class="muted">Ce message tutoie votre enfant : écrivez de la même façon.</p>
+      <div class="field">
+        <label for="child-achievement">Une réussite de l'année</label>
+        <input id="child-achievement" maxlength="300" autocomplete="off" placeholder="tu as appris à faire du vélo">
+      </div>
+      <div class="field">
+        <label for="child-message">Un mot de votre part</label>
+        <textarea id="child-message" maxlength="300" rows="2" placeholder="Nous sommes très fiers de toi"></textarea>
+      </div>
+      <div class="field">
+        <label for="child-signature">Signé par</label>
+        <input id="child-signature" maxlength="40" autocomplete="off" placeholder="Papa et Maman">
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Confort (facultatif)</legend>
+      <label class="choice"><input id="comfort-readAloud" type="checkbox"> Lire les questions et les films à voix haute</label>
+      <label class="choice"><input id="comfort-largeText" type="checkbox"> Texte agrandi et espacé, boutons plus grands</label>
+      <label class="choice"><input id="comfort-calm" type="checkbox"> Mode calme : une seule question, images fixes, musique douce</label>
+      <label class="choice"><input id="comfort-colorBlind" type="checkbox"> Couleurs adaptées au daltonisme</label>
+      <p id="voice-help" class="muted" hidden>Aucune voix française n'est installée sur cet appareil : la lecture à voix haute ne fonctionnera pas ici. Vous pouvez en ajouter une dans les réglages du système.</p>
+      <details>
+        <summary>Choisir un niveau différent par matière</summary>
+        <div class="subject-levels">
+        <div class="field">
+          <label for="level-maths">Mathématiques</label>
+          <select id="level-maths"><option value="0">Comme la classe</option><option value="1">CP</option><option value="2">CE1</option><option value="3">CE2</option><option value="4">CM1</option><option value="5">CM2</option></select>
+        </div>
+        <div class="field">
+          <label for="level-french">Français</label>
+          <select id="level-french"><option value="0">Comme la classe</option><option value="1">CP</option><option value="2">CE1</option><option value="3">CE2</option><option value="4">CM1</option><option value="5">CM2</option></select>
+        </div>
+        <div class="field">
+          <label for="level-logic">Logique</label>
+          <select id="level-logic"><option value="0">Comme la classe</option><option value="1">CP</option><option value="2">CE1</option><option value="3">CE2</option><option value="4">CM1</option><option value="5">CM2</option></select>
+        </div>
+        <div class="field">
+          <label for="level-english">Anglais</label>
+          <select id="level-english"><option value="0">Comme la classe</option><option value="1">CP</option><option value="2">CE1</option><option value="3">CE2</option><option value="4">CM1</option><option value="5">CM2</option></select>
+        </div>
+        <div class="field">
+          <label for="level-world">Découverte du monde</label>
+          <select id="level-world"><option value="0">Comme la classe</option><option value="1">CP</option><option value="2">CE1</option><option value="3">CE2</option><option value="4">CM1</option><option value="5">CM2</option></select>
+        </div>
+        </div>
+      </details>
+    </fieldset>
+    <div class="actions">
+      <button class="button primary">Enregistrer</button>
+      <button id="child-cancel" type="button" class="button" hidden>Annuler</button>
+    </div>
+  </form>
+
+  <form id="settings-form" class="panel settings-form">
+    <h2>Réglages</h2>
+    <div class="field">
+      <label for="settings-pace">Ouverture des cases</label>
+      <select id="settings-pace">
+        <option value="dated">Une par jour, à partir du 1er décembre</option>
+        <option value="free">L'une après l'autre, à votre rythme</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="settings-code">Code des parents (4 chiffres, facultatif)</label>
+      <input id="settings-code" inputmode="numeric" pattern="\d{4}" maxlength="4" autocomplete="off">
+      <p class="muted">Il éloigne les curieux des cadeaux, mais ne remplace pas un vrai mot de passe.</p>
+    </div>
+    <p id="settings-recovery" class="recovery" hidden>Code de secours, à noter sur papier : <strong id="settings-recovery-code"></strong>. Il réinitialise le code des parents en cas d'oubli.</p>
+    <button class="button primary">Enregistrer les réglages</button>
+  </form>
+
+  <section id="backup" class="panel" aria-labelledby="backup-title">
+    <h2 id="backup-title">Sauvegarde</h2>
+    <p>Chaque exercice terminé et chaque cadeau sont enregistrés automatiquement {% if edition == "local" %}sur cet ordinateur{% else %}dans ce navigateur{% endif %}. Une sauvegarde est une copie de secours : téléchargez-la une fois par semaine.</p>
+    <div class="actions">
+      <button id="backup-export" type="button" class="button primary">Télécharger une sauvegarde</button>
+      <label class="button" for="backup-import">Restaurer une sauvegarde</label>
+      <input id="backup-import" class="visually-hidden" type="file" accept="application/json,.json">
+      <button id="backup-erase" type="button" class="button danger">Tout effacer</button>
+    </div>
+    <details>
+      <summary>Comment retrouver mes données ?</summary>
+      <ol>
+        <li>Ouvrez cette page sur le nouvel appareil, dans l'édition en ligne ou téléchargée.</li>
+        <li>Cliquez sur « Restaurer une sauvegarde » et choisissez le fichier <code>calendrier-avent-….json</code>, souvent rangé dans « Téléchargements ».</li>
+        <li>Les calendriers, les progrès et les cadeaux reviennent. Ce fichier ne s'ouvre pas par un double-clic.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>Quand mes données peuvent-elles disparaître ?</summary>
+      <ul>
+        {% if edition == "local" %}
+        <li>Si vous cliquez sur « Tout effacer », ou si vous supprimez le dossier de données de l'application.</li>
+        <li>Si l'ordinateur est réinitialisé, perdu ou en panne.</li>
+        <li>Remplacer l'application par une nouvelle version ne supprime rien.</li>
+        {% else %}
+        <li>Si vous cliquez sur « Tout effacer », ou si vous videz les données du navigateur.</li>
+        <li>À la fermeture d'une fenêtre de navigation privée.</li>
+        <li>Sur Safari (iPhone, iPad, Mac), après plusieurs jours d'utilisation sans ouvrir le calendrier.</li>
+        <li>Un autre navigateur ou un autre appareil ne voit pas vos données.</li>
+        {% endif %}
+      </ul>
+    </details>
+    <details>
+      <summary>Pourquoi n'y a-t-il pas de compte en ligne ?</summary>
+      <p>Un compte obligerait à envoyer les prénoms, les progrès et les réglages des enfants sur un serveur. Ici, personne d'autre que vous ne peut les lire. En contrepartie, l'éditeur ne peut pas les récupérer à votre place.</p>
+    </details>
+  </section>
+</div>
+
+<dialog id="report-dialog" class="dialog" aria-labelledby="report-title">
+  <header>
+    <h2 id="report-title"></h2>
+    <button id="report-close" type="button" class="button icon" aria-label="Fermer">✕</button>
+  </header>
+  <select id="report-season" aria-label="Année du bilan"></select>
+  <p id="report-summary"></p>
+  <ul id="report-subjects" class="report-subjects"></ul>
+  <p class="muted">Les nombres comptent les réponses justes du premier coup. La difficulté s'adapte à votre enfant : ce bilan donne une tendance, il ne remplace pas l'avis de son enseignant.</p>
+  <div class="actions">
+    <button id="report-print" type="button" class="button primary">Imprimer</button>
+  </div>
+</dialog>
+{% endblock %}

@@ -1,0 +1,142 @@
+/*
+ * Design tokens of the calendar.
+ * Visual identity "Midnight Raspberry & Gold": raspberry, plum and champagne gold · titles Outfit · body Inter.
+ */
+
+/* ========== Fonts ========== */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/Inter-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('../fonts/Outfit-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* ========== Light theme ========== */
+
+:root {
+  --raspberry: #d1345b;
+  --plum: #862b59;
+  --dark-plum: #4a1a3a;
+  --night: #1d1030;
+  --gold: #f3e5ab;
+  --on-accent: #fafafa;
+
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --sunken: #f4f1f2;
+  --border: #e0dade;
+  --text: #1a1a1a;
+  --muted: #5f5f5f;
+  --accent: #c22a50;
+  --accent-strong: #c22a50;
+  --accent-soft: #fbe6ec;
+  --gold-line: var(--gold);
+  --warn: #8a4207;
+  --warn-soft: #fdf3dc;
+  --danger: #b91c1c;
+  --success: #04724d;
+  --success-soft: #dff5ea;
+
+  /* Favourite colour of the child, chosen by a data-color attribute. */
+  --child-color: var(--raspberry);
+  --on-child-color: #ffffff;
+  --spark: #ffd166;
+
+  --radius: 14px;
+  --radius-small: 8px;
+  --radius-pill: 50px;
+  --font-title: 'Outfit', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --shadow: 0 1px 2px rgb(26 26 26 / 5%), 0 3px 10px rgb(26 26 26 / 7%);
+  --shadow-raised: 0 20px 50px rgb(0 0 0 / 35%);
+
+  color-scheme: light dark;
+}
+
+/* ========== Dark theme ========== */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --surface: #1b1b1b;
+    --sunken: #242424;
+    --border: #343034;
+    --text: #efefef;
+    --muted: #a8a8a8;
+    --accent: #ef7f9f;
+    --accent-strong: var(--plum);
+    --accent-soft: #3a1a2a;
+    --gold-line: #5a5030;
+    --warn: #f5b754;
+    --warn-soft: #3a2c12;
+    --danger: #f87171;
+    --success: #4ade9c;
+    --success-soft: #12352a;
+    --shadow: 0 1px 3px rgb(0 0 0 / 45%);
+  }
+}
+
+/* ========== Printing: dark ink on white, even from the dark theme ========== */
+
+@media print {
+  :root {
+    --text: #1a1a1a;
+    --muted: #4a4a4a;
+    --border: #c8c8c8;
+    --surface: #ffffff;
+    --sunken: #eeeeee;
+    --accent: #c22a50;
+
+    color-scheme: light;
+  }
+}
+
+/* ========== Colour-blind mode: blue against orange, instead of green against red ========== */
+
+[data-color-blind] {
+  --success: #00517d;
+  --success-soft: #dceefa;
+  --warn: #8a4207;
+  --warn-soft: #ffe9d1;
+  --danger: #8a4207;
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-color-blind] {
+    --success: #7cc8f5;
+    --success-soft: #0f2f45;
+    --warn: #ffb86b;
+    --warn-soft: #3d2710;
+    --danger: #ffb86b;
+  }
+}
+
+/* ========== Colours of the children ========== */
+
+[data-color='raspberry'] {
+  --child-color: #d1345b;
+}
+
+[data-color='forest'] {
+  --child-color: #2f8f5b;
+}
+
+[data-color='sky'] {
+  --child-color: #3b7dd8;
+}
+
+[data-color='violet'] {
+  --child-color: #8b5cf6;
+}
+
+[data-color='orange'] {
+  --child-color: #e07a2f;
+}

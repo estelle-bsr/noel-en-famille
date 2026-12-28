@@ -1,0 +1,124 @@
+{% extends "advent/base.html" %}
+{% block content %}
+{% include "advent/parent_gate.html" %}
+<div id="parent-content" hidden>
+  <div class="dashboard-heading">
+    <h1><label for="gift-season">Cadeaux de Noël</label></h1>
+    <select id="gift-season"></select>
+    <button id="shopping-open" type="button" class="button" hidden>Liste de courses</button>
+    <button id="gift-add" type="button" class="button primary">+ Ajouter un cadeau</button>
+  </div>
+
+  <section id="dashboard-empty" class="panel dashboard-empty">
+    <h2>Qui gâtez-vous cette année ?</h2>
+    <p>Ajoutez une idée, ou un cadeau d'un Noël passé. Chaque personne aura sa carte, avec son budget et ses cadeaux.</p>
+  </section>
+
+  <div id="dashboard">
+    <section class="panel summary" aria-label="Budget de l'année">
+      <div class="summary-budget">
+        <div class="summary-line">
+          <p class="budget-line">
+            <strong id="summary-spent" class="summary-figure"></strong> dépensés sur
+            <input id="budget-total" type="number" min="0" max="100000" step="0.01" aria-label="Budget total, en euros"> €
+          </p>
+          <p id="summary-remaining"></p>
+        </div>
+        <div id="summary-bar"></div>
+        <p id="summary-planned" class="muted"></p>
+      </div>
+      <dl class="summary-tiles">
+        <div>
+          <dt>ont leur cadeau</dt>
+          <dd id="summary-ready"></dd>
+        </div>
+        <div>
+          <dt>par personne, en moyenne</dt>
+          <dd id="summary-average"></dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="people-heading">
+      <h2>Vos proches</h2>
+      <label for="gift-search" class="visually-hidden">Rechercher</label>
+      <input id="gift-search" type="search" placeholder="Rechercher une personne ou un cadeau">
+    </div>
+    <div id="people" class="people"></div>
+
+    <section id="history" class="panel">
+      <h2>D'un Noël à l'autre</h2>
+      <div id="history-years" class="history"></div>
+    </section>
+  </div>
+</div>
+
+<dialog id="gift-dialog" class="dialog" aria-labelledby="gift-dialog-title">
+  <form id="gift-form">
+    <header>
+      <h2 id="gift-dialog-title"></h2>
+      <button id="gift-close" type="button" class="button icon" aria-label="Fermer">✕</button>
+    </header>
+    <fieldset class="gift-kinds">
+      <legend class="visually-hidden">De quoi s'agit-il ?</legend>
+      <label><input type="radio" name="status" value="idea" checked> Idée</label>
+      <label><input type="radio" name="status" value="offered"> Offert</label>
+      <label><input type="radio" name="status" value="received"> Reçu</label>
+    </fieldset>
+    <div class="field">
+      <label id="gift-person-label" for="gift-person"></label>
+      <input id="gift-person" list="known-people" maxlength="40" autocomplete="off" required>
+      <datalist id="known-people"></datalist>
+    </div>
+    <div class="field">
+      <label for="gift-label">Quel cadeau ?</label>
+      <input id="gift-label" maxlength="300" autocomplete="off" required>
+    </div>
+    <div class="field-pair">
+      <div class="field">
+        <label id="gift-price-label" for="gift-price"></label>
+        <input id="gift-price" type="number" min="0" max="100000" step="0.01" placeholder="facultatif">
+      </div>
+      <div class="field">
+        <label for="gift-year">Noël</label>
+        <input id="gift-year" type="number" min="1950" max="2100" required>
+      </div>
+    </div>
+    <div id="gift-alert" class="gift-alert" role="alert" hidden></div>
+    <div class="actions">
+      <button id="gift-submit" class="button primary"></button>
+      <button id="gift-next" class="button">Ajouter, puis un autre</button>
+      <button id="gift-remove" type="button" class="button danger">Supprimer</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="person-dialog" class="dialog" aria-labelledby="person-dialog-title">
+  <form id="person-form">
+    <header>
+      <h2 id="person-dialog-title">Renommer</h2>
+      <button id="person-close" type="button" class="button icon" aria-label="Fermer">✕</button>
+    </header>
+    <div class="field">
+      <label for="person-name">Prénom ou surnom</label>
+      <input id="person-name" maxlength="40" autocomplete="off" required>
+    </div>
+    <p id="person-warning" class="gift-alert" role="alert" hidden>⚠ Cette personne a déjà une carte. Leurs cadeaux seront réunis.</p>
+    <div class="actions">
+      <button id="person-submit" class="button primary"></button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="shopping-dialog" class="dialog" aria-labelledby="shopping-title">
+  <header>
+    <h2 id="shopping-title"></h2>
+    <button id="shopping-close" type="button" class="button icon" aria-label="Fermer">✕</button>
+  </header>
+  <div id="shopping-list" class="shopping-list"></div>
+  <p id="shopping-total" class="shopping-total"></p>
+  <div class="actions">
+    <button id="shopping-print" type="button" class="button primary">Imprimer</button>
+  </div>
+</dialog>
+{% endblock %}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr" data-edition="{{ edition }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src blob:; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="Calendrier de l'Avent éducatif : un exercice par jour, un petit film de Noël à la clé.">
+    {% if edition == "web" %}
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:url" content="https://estelle-bsr.github.io/calendrier-avent/">
+    <meta property="og:title" content="Calendrier de l'Avent éducatif">
+    <meta property="og:description" content="Un exercice par jour, un film de Noël à la clé. Côté adultes : cadeaux et budget.">
+    <meta property="og:image" content="https://estelle-bsr.github.io/calendrier-avent/static/images/social-preview.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="640">
+    <meta property="og:image:alt" content="Le logo du calendrier et un film : un lutin devant un sapin">
+    <meta name="twitter:card" content="summary_large_image">
+    {% endif %}
+    <title>{{ page.title }} — Calendrier de l'Avent</title>
+    <link rel="icon" href="static/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="static/css/tokens.css">
+    <link rel="stylesheet" href="static/css/themes.css">
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/{{ page.template }}.css">
+    {% block script %}<script type="module" src="static/js/pages/{{ page.template }}-page.js"></script>{% endblock %}
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Aller au contenu</a>
+    <header class="top-bar">
+      <a class="brand" href="index.html">
+        <img src="static/images/logo.svg" alt="" width="36" height="36">
+        Calendrier de l'Avent
+      </a>
+      <nav aria-label="Navigation principale">
+        {% for link in pages %}{% if link.template != "legal" %}
+        <a href="{{ link.file_name }}"{% if link == page %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endif %}{% endfor %}
+      </nav>
+    </header>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <main id="content">
+      {% block content %}{% endblock %}
+    </main>
+    <footer>
+      © 2026 Estelle BOISSERIE · <a href="informations-legales.html">Informations légales</a>
+    </footer>
+  </body>
+</html>

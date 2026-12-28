@@ -1,0 +1,43 @@
+{% extends "advent/base.html" %}
+{% block script %}{% endblock %}
+{% block content %}
+<article class="legal">
+  <h1>Informations légales</h1>
+
+  <h2>Éditeur et hébergement</h2>
+  <p>Estelle BOISSERIE, projet personnel non commercial. Contact : <a href="https://www.linkedin.com/in/estelle-boisserie" rel="noreferrer">LinkedIn</a>.</p>
+  {% if edition == "local" %}
+  <p>Cette édition fonctionne sur votre ordinateur, sans hébergeur.</p>
+  {% else %}
+  <p>Hébergement : GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  {% endif %}
+
+  <h2>Vos données</h2>
+  <ul>
+    <li><strong>L'éditeur ne reçoit et ne collecte aucune donnée personnelle.</strong> Il n'y a ni compte, ni publicité, ni mesure d'audience.</li>
+    {% if edition == "local" %}
+    <li>Les prénoms, progrès, cadeaux et budgets sont enregistrés dans un fichier de votre ordinateur. Un cookie technique, nécessaire à la sécurité, protège l'enregistrement.</li>
+    {% else %}
+    <li>Les prénoms, progrès, cadeaux et budgets sont enregistrés dans ce navigateur. Aucun cookie n'est déposé.</li>
+    <li>GitHub enregistre l'adresse IP des visiteurs pour la sécurité de son service, selon sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">déclaration de confidentialité</a>.</li>
+    {% endif %}
+    <li>Les vidéos sont créées et enregistrées sur votre appareil. La lecture à voix haute n'utilise que les voix installées sur l'appareil.</li>
+    <li>Le thème de la Nativité, qui peut révéler une religion, n'est jamais activé par défaut. Ce choix reste sur votre appareil.</li>
+    <li>Pour tout supprimer : page « Famille », bouton « Tout effacer ».</li>
+  </ul>
+  <p>Le calendrier est à configurer par un parent. Un surnom suffit : le vrai prénom n'est jamais nécessaire.</p>
+
+  <h2>Licence</h2>
+  <p>© 2026 Estelle BOISSERIE. Distribué sous licence <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" rel="noreferrer">PolyForm Noncommercial 1.0.0</a> : usage personnel et pédagogique autorisé, usage commercial interdit sans accord écrit. Le logiciel est fourni « en l'état », sans garantie.</p>
+
+  <h2>Crédits</h2>
+  <ul>
+    <li>Exercices, histoires, dessins et logo : créés pour ce projet.</li>
+    <li>Musiques : airs du domaine public (« Jingle Bells », « Mon beau sapin », « Douce nuit », « Les anges dans nos campagnes », « Adeste fideles », « We Wish You a Merry Christmas »), joués par le code.</li>
+    <li>Polices Inter (© 2020 The Inter Project Authors) et Outfit (© 2021 The Outfit Project Authors) : <a href="static/fonts/OFL-Inter.txt">SIL Open Font License 1.1</a>.</li>
+    {% if edition == "local" %}
+    <li>Logiciels inclus : Python, Django, WhiteNoise, Waitress et SQLite. Leurs licences sont dans <a href="static/licenses/THIRD_PARTY_NOTICES.txt">ce document</a>.</li>
+    {% endif %}
+  </ul>
+</article>
+{% endblock %}

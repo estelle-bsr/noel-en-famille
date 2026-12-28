@@ -1,0 +1,18 @@
+[project]
+name = "calendrier-avent"
+version = "1.0.0"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["advent/migrations", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "D", "UP", "B", "S", "SIM", "C4", "PTH", "RET", "ARG", "ERA"]
+# D104: empty packages. D203/D213 contradict D211/D212. ARG002: Django imposes the signature of handle().
+ignore = ["D104", "D203", "D213", "ARG001", "ARG002"]
+
+[tool.ruff.lint.per-file-ignores]
+# Exercises need repeatable draws, not cryptographic randomness.
+"advent/content/*" = ["S311"]
+"tests/*" = ["S101", "S603", "S607"]

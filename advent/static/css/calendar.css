@@ -1,0 +1,349 @@
+/* Calendar page: welcome, board, exercises and films. */
+
+/* ========== Welcome ========== */
+
+.hero {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  padding: clamp(28px, 7vw, 72px);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--night), var(--plum));
+  color: var(--on-accent);
+}
+
+.hero canvas {
+  width: calc(100% + 2 * clamp(28px, 7vw, 72px));
+  height: clamp(200px, 38vw, 360px);
+  margin: calc(-1 * clamp(28px, 7vw, 72px)) calc(-1 * clamp(28px, 7vw, 72px)) 12px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  object-fit: cover;
+  object-position: center 62%;
+}
+
+.hero h1 {
+  max-width: 18ch;
+  margin: 0;
+  color: var(--gold);
+  font-size: clamp(2rem, 6vw, 3.4rem);
+}
+
+.hero p {
+  max-width: 56ch;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* ========== Heading and progress ========== */
+
+.calendar-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.sparks {
+  display: grid;
+  gap: 6px;
+  margin: 18px 0 22px;
+  font-weight: 600;
+}
+
+.sparks progress {
+  width: 100%;
+  height: 14px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--sunken);
+  overflow: hidden;
+  appearance: none;
+}
+
+.sparks progress::-webkit-progress-bar {
+  background: var(--sunken);
+}
+
+.sparks progress::-webkit-progress-value {
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--child-color), var(--spark));
+}
+
+.sparks progress::-moz-progress-bar {
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--child-color), var(--spark));
+}
+
+/* ========== Crib of the Nativity ========== */
+
+.crib {
+  margin: 0 0 22px;
+}
+
+.crib canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.crib figcaption {
+  margin-top: 8px;
+}
+
+/* ========== Board ========== */
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: linear-gradient(170deg, var(--board-top), var(--board-bottom));
+  list-style: none;
+}
+
+.door {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border: 2px var(--door-border) rgb(243 229 171 / 35%);
+  border-radius: var(--door-radius);
+  background: var(--door-background);
+  color: var(--gold);
+  font: 700 clamp(1.3rem, 4vw, 2.4rem) var(--font-title);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.door.available {
+  border-color: var(--gold);
+  background: var(--child-color);
+  color: var(--on-child-color);
+  animation: door-glow 2.4s ease-in-out infinite;
+}
+
+.door:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.door:focus-visible {
+  outline-color: var(--gold);
+}
+
+.door:disabled {
+  opacity: 0.75;
+  cursor: default;
+}
+
+.door canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.door .door-number {
+  text-shadow: 0 1px 3px rgb(0 0 0 / 60%);
+}
+
+.door.finished .door-number {
+  position: absolute;
+  inset: var(--door-number-inset);
+  min-width: 1.9em;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: rgb(29 16 48 / 85%);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.door-label,
+.door-stars {
+  position: absolute;
+  right: 6px;
+  bottom: 4px;
+  padding: 0 8px;
+  border-radius: var(--radius-pill);
+  background: rgb(29 16 48 / 85%);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+@keyframes door-glow {
+  50% {
+    box-shadow: 0 0 18px rgb(243 229 171 / 65%);
+  }
+}
+
+/* ========== Dialog ========== */
+
+.door-dialog {
+  width: min(860px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-raised);
+}
+
+.door-dialog::backdrop {
+  background: rgb(20 8 24 / 75%);
+}
+
+.door-dialog > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 2px solid var(--gold-line);
+}
+
+.door-dialog h2 {
+  margin: 0;
+}
+
+#door-content {
+  padding: 20px;
+}
+
+/* ========== Exercise ========== */
+
+.exercise {
+  display: grid;
+  gap: 18px;
+}
+
+.question-line {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.question-line .button {
+  flex: none;
+}
+
+.question-prompt {
+  margin: 0;
+  font: 600 clamp(1.2rem, 3vw, 1.5rem) / 1.4 var(--font-title);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.options .button {
+  border-radius: var(--radius-small);
+  font-size: 1.05rem;
+}
+
+.options .wrong {
+  opacity: 1;
+  border-color: var(--danger);
+  color: var(--danger);
+  text-decoration: line-through;
+}
+
+.answer-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.answer-form input {
+  flex: 1;
+  min-width: 160px;
+  font-size: 1.2rem;
+}
+
+.pieces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 62px;
+  padding: 8px;
+  border-radius: var(--radius-small);
+}
+
+.pieces.answer-line {
+  border: 2px dashed var(--muted);
+  background: var(--sunken);
+}
+
+.pieces .button {
+  min-width: 44px;
+  padding: 6px 14px;
+  border-radius: var(--radius-small);
+  font-size: 1.15rem;
+}
+
+.feedback {
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: var(--radius-small);
+}
+
+.feedback.right {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.feedback.hint {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+/* ========== Film ========== */
+
+.film {
+  display: grid;
+  gap: 14px;
+}
+
+.film canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-small);
+  background: var(--night);
+}
+
+.film progress {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.film summary {
+  cursor: pointer;
+}
+
+/* ========== Small screens ========== */
+
+@media (width <= 760px) {
+  .board {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .door .door-stars {
+    display: none;
+  }
+}
+
+@media (width <= 420px) {
+  .board {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

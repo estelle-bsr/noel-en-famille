@@ -1,0 +1,109 @@
+/* Family page: profiles, settings and backup. */
+
+/* ========== Children ========== */
+
+.child-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 14px;
+  margin: 0 0 24px;
+}
+
+.child-list .panel {
+  margin: 0;
+  border-left: 6px solid var(--child-color);
+}
+
+.child-list .actions {
+  margin-top: 12px;
+}
+
+section[aria-labelledby='children-title'] {
+  margin-top: 24px;
+}
+
+/* ========== Forms ========== */
+
+.child-form,
+.settings-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 14px;
+}
+
+.child-form h2,
+.child-form fieldset,
+.child-form .actions,
+.settings-form h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.theme-fields {
+  align-items: start;
+}
+
+.theme-fields canvas {
+  width: min(480px, 100%);
+  height: auto;
+  border-radius: var(--radius-small);
+}
+
+.subject-levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.child-form fieldset {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+.settings-form {
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+}
+
+.settings-form .recovery {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: var(--radius-small);
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+.settings-form > .button {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+section.panel .actions {
+  margin: 14px 0;
+}
+
+summary {
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+/* ========== Report ========== */
+
+.report-subjects {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.report-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}

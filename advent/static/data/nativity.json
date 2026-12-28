@@ -1,0 +1,927 @@
+{
+  "1": {
+    "title": "Le temps de l’attente",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "lantern",
+            "x": 480,
+            "y": 610,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "youngShepherd",
+            "x": 760,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "L’Avent commence. Ce mot veut dire « venue ».",
+          "Pendant vingt-quatre jours, on prépare son cœur et sa maison pour Noël.",
+          "Chaque jour, {name}, une nouvelle figure rejoindra ta crèche."
+        ]
+      }
+    ]
+  },
+  "2": {
+    "title": "La promesse",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "prophet",
+            "x": 640,
+            "y": 620,
+            "scale": 1.3,
+            "motion": "bob"
+          },
+          {
+            "name": "star",
+            "x": 960,
+            "y": 180,
+            "scale": 0.7,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Depuis très longtemps, tout un peuple attend un sauveur.",
+          "Le prophète Isaïe avait annoncé une grande lumière dans la nuit.",
+          "Cette promesse passe de famille en famille."
+        ]
+      }
+    ]
+  },
+  "3": {
+    "title": "Zacharie au Temple",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "zechariah",
+            "x": 480,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "still"
+          },
+          {
+            "name": "angel",
+            "x": 800,
+            "y": 480,
+            "scale": 1.1,
+            "motion": "float"
+          }
+        ],
+        "captions": [
+          "Zacharie est prêtre. Lui et sa femme Élisabeth n’ont pas d’enfant.",
+          "L’ange Gabriel lui annonce : « Ta femme aura un fils, et tu l’appelleras Jean. »",
+          "Zacharie a du mal à y croire, et il en perd la parole !"
+        ]
+      }
+    ]
+  },
+  "4": {
+    "title": "Une maison à Nazareth",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "mary",
+            "x": 520,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "joseph",
+            "x": 780,
+            "y": 620,
+            "scale": 1.25,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "À Nazareth, un village de Galilée, vit une jeune femme : Marie.",
+          "Elle est promise à Joseph, le charpentier.",
+          "Ils ne savent pas encore que leur vie va changer."
+        ]
+      }
+    ]
+  },
+  "5": {
+    "title": "L’ange Gabriel",
+    "melody": "angels",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "mary",
+            "x": 480,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "still"
+          },
+          {
+            "name": "angel",
+            "x": 800,
+            "y": 470,
+            "scale": 1.2,
+            "motion": "float"
+          }
+        ],
+        "captions": [
+          "Un jour, l’ange Gabriel vient trouver Marie.",
+          "« N’aie pas peur, Marie. Tu auras un fils, et tu l’appelleras Jésus. »",
+          "« Il sera appelé Fils de Dieu », dit l’ange."
+        ]
+      }
+    ]
+  },
+  "6": {
+    "title": "Saint Nicolas",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "nicholas",
+            "x": 640,
+            "y": 620,
+            "scale": 1.35,
+            "motion": "bob"
+          },
+          {
+            "name": "gift",
+            "x": 890,
+            "y": 610,
+            "scale": 0.9,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Faisons une pause : le 6 décembre, on fête saint Nicolas.",
+          "Cet évêque, qui vivait il y a très longtemps, est connu pour sa générosité.",
+          "Et toi, {name}, à qui aimerais-tu faire plaisir aujourd’hui ?"
+        ]
+      }
+    ]
+  },
+  "7": {
+    "title": "Le oui de Marie",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "mary",
+            "x": 640,
+            "y": 620,
+            "scale": 1.4,
+            "motion": "still"
+          },
+          {
+            "name": "star",
+            "x": 940,
+            "y": 200,
+            "scale": 0.7,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Marie est étonnée. Elle pose une question, puis elle réfléchit.",
+          "Et elle répond oui, avec confiance.",
+          "Ce petit mot va tout changer."
+        ]
+      }
+    ]
+  },
+  "8": {
+    "title": "Les lumières du 8 décembre",
+    "melody": "angels",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "lantern",
+            "x": 380,
+            "y": 620,
+            "scale": 0.9,
+            "motion": "still"
+          },
+          {
+            "name": "mary",
+            "x": 640,
+            "y": 620,
+            "scale": 1.3,
+            "motion": "still"
+          },
+          {
+            "name": "lantern",
+            "x": 900,
+            "y": 620,
+            "scale": 0.9,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Le 8 décembre, les catholiques fêtent Marie.",
+          "À Lyon, ce soir-là, on pose de petites lumières aux fenêtres.",
+          "Une seule flamme éclaire déjà toute une pièce."
+        ]
+      }
+    ]
+  },
+  "9": {
+    "title": "Marie rend visite à Élisabeth",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "mary",
+            "x": 520,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "elizabeth",
+            "x": 770,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Marie part voir Élisabeth, sa parente, dans la montagne.",
+          "Élisabeth attend un bébé, elle aussi.",
+          "En entendant Marie, l’enfant bouge de joie dans son ventre !"
+        ]
+      }
+    ]
+  },
+  "10": {
+    "title": "Le chant de Marie",
+    "melody": "angels",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "mary",
+            "x": 640,
+            "y": 620,
+            "scale": 1.35,
+            "motion": "sway"
+          },
+          {
+            "name": "oliveTree",
+            "x": 920,
+            "y": 610,
+            "scale": 1.3,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Marie est si heureuse qu’elle se met à chanter.",
+          "Elle remercie Dieu, qui prend soin des plus petits.",
+          "On appelle ce chant le Magnificat."
+        ]
+      }
+    ]
+  },
+  "11": {
+    "title": "Le rêve de Joseph",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "joseph",
+            "x": 470,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "still"
+          },
+          {
+            "name": "angel",
+            "x": 810,
+            "y": 450,
+            "scale": 1.1,
+            "motion": "float"
+          }
+        ],
+        "captions": [
+          "Joseph est inquiet : il ne sait pas quoi faire.",
+          "Une nuit, un ange lui parle en rêve : « N’aie pas peur. »",
+          "Au réveil, Joseph accueille Marie chez lui."
+        ]
+      }
+    ]
+  },
+  "12": {
+    "title": "Son nom est Jean",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "zechariah",
+            "x": 480,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "elizabeth",
+            "x": 740,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "scroll",
+            "x": 980,
+            "y": 590,
+            "scale": 0.7,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Le fils d’Élisabeth et de Zacharie est né.",
+          "Sur une tablette, Zacharie écrit : « Son nom est Jean. »",
+          "Aussitôt, il retrouve la parole. Tu es à la moitié du chemin, {name} !"
+        ]
+      }
+    ]
+  },
+  "13": {
+    "title": "Sainte Lucie",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "lucy",
+            "x": 640,
+            "y": 620,
+            "scale": 1.35,
+            "motion": "bob"
+          },
+          {
+            "name": "lantern",
+            "x": 890,
+            "y": 620,
+            "scale": 0.8,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Le 13 décembre, on fête sainte Lucie.",
+          "Son nom vient d’un mot latin qui veut dire « lumière ».",
+          "En Suède, on porte ce jour-là une couronne de bougies."
+        ]
+      }
+    ]
+  },
+  "14": {
+    "title": "L’ordre de l’empereur",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "messenger",
+            "x": 520,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "scroll",
+            "x": 790,
+            "y": 590,
+            "scale": 1.1,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Un messager arrive : l’empereur Auguste veut compter les habitants.",
+          "Chacun doit se faire inscrire dans la ville de sa famille.",
+          "Pour Joseph, c’est Bethléem, la ville du roi David."
+        ]
+      }
+    ]
+  },
+  "15": {
+    "title": "Le départ",
+    "melody": "angels",
+    "shots": [
+      {
+        "backdrop": "nazareth",
+        "actors": [
+          {
+            "name": "joseph",
+            "x": 420,
+            "y": 620,
+            "scale": 1.15,
+            "motion": "bob"
+          },
+          {
+            "name": "donkey",
+            "x": 660,
+            "y": 620,
+            "scale": 1.3,
+            "motion": "bob"
+          },
+          {
+            "name": "mary",
+            "x": 900,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Marie et Joseph se préparent. Le bébé naîtra bientôt.",
+          "La tradition raconte qu’un âne les accompagne.",
+          "Il porte les bagages sans se plaindre."
+        ]
+      }
+    ]
+  },
+  "16": {
+    "title": "La longue route",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "joseph",
+            "x": 420,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "bob"
+          },
+          {
+            "name": "mary",
+            "x": 580,
+            "y": 620,
+            "scale": 1.05,
+            "motion": "bob"
+          },
+          {
+            "name": "donkey",
+            "x": 790,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "palm",
+            "x": 1060,
+            "y": 610,
+            "scale": 1.2,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "De Nazareth à Bethléem, il y a plus de cent kilomètres.",
+          "Il faut marcher plusieurs jours, dans les collines.",
+          "Quand on est fatigué, on avance un pas après l’autre."
+        ]
+      }
+    ]
+  },
+  "17": {
+    "title": "La première crèche vivante",
+    "melody": "angels",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "francis",
+            "x": 440,
+            "y": 620,
+            "scale": 1.2,
+            "motion": "bob"
+          },
+          {
+            "name": "ox",
+            "x": 690,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "still"
+          },
+          {
+            "name": "donkey",
+            "x": 940,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Qui a eu l’idée de la crèche vivante ? Saint François d’Assise !",
+          "C’était en 1223, à Greccio, un village d’Italie.",
+          "Depuis, on installe des crèches dans le monde entier."
+        ]
+      }
+    ]
+  },
+  "18": {
+    "title": "Bethléem, enfin",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "bethlehem",
+        "actors": [
+          {
+            "name": "joseph",
+            "x": 460,
+            "y": 620,
+            "scale": 1.15,
+            "motion": "still"
+          },
+          {
+            "name": "mary",
+            "x": 620,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "still"
+          },
+          {
+            "name": "innkeeper",
+            "x": 850,
+            "y": 620,
+            "scale": 1.15,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Voici Bethléem ! Mais la ville est pleine de voyageurs.",
+          "Il n’y a plus de place pour eux dans la salle commune.",
+          "Où vont-ils dormir ?"
+        ]
+      }
+    ]
+  },
+  "19": {
+    "title": "Un abri pour la nuit",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "stable",
+            "x": 640,
+            "y": 590,
+            "scale": 1.35,
+            "motion": "still"
+          },
+          {
+            "name": "straw",
+            "x": 640,
+            "y": 610,
+            "scale": 1.3,
+            "motion": "still"
+          },
+          {
+            "name": "manger",
+            "x": 640,
+            "y": 620,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "lantern",
+            "x": 850,
+            "y": 610,
+            "scale": 0.6,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Ils trouvent un abri tout simple, là où l’on garde les bêtes.",
+          "Il y a de la paille, et une mangeoire.",
+          "Ce n’est pas un palais, mais il y fait doux."
+        ]
+      }
+    ]
+  },
+  "20": {
+    "title": "Le bœuf et l’âne",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "stable",
+            "x": 640,
+            "y": 590,
+            "scale": 1.35,
+            "motion": "still"
+          },
+          {
+            "name": "straw",
+            "x": 640,
+            "y": 610,
+            "scale": 1.3,
+            "motion": "still"
+          },
+          {
+            "name": "donkey",
+            "x": 460,
+            "y": 608,
+            "scale": 0.95,
+            "motion": "still"
+          },
+          {
+            "name": "ox",
+            "x": 830,
+            "y": 608,
+            "scale": 0.95,
+            "motion": "still",
+            "isFlipped": true
+          }
+        ],
+        "captions": [
+          "Dans nos crèches, un bœuf et un âne veillent.",
+          "La Bible n’en parle pas au moment de la naissance : c’est une tradition.",
+          "On aime imaginer que leur souffle réchauffait l’étable."
+        ]
+      }
+    ]
+  },
+  "21": {
+    "title": "Les bergers dans la nuit",
+    "melody": "angels",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "shepherd",
+            "x": 420,
+            "y": 620,
+            "scale": 1.15,
+            "motion": "still"
+          },
+          {
+            "name": "campfire",
+            "x": 620,
+            "y": 630,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "youngShepherd",
+            "x": 800,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "still"
+          },
+          {
+            "name": "sheep",
+            "x": 1000,
+            "y": 620,
+            "scale": 1.0,
+            "motion": "bob"
+          },
+          {
+            "name": "sheep",
+            "x": 260,
+            "y": 625,
+            "scale": 0.9,
+            "motion": "bob"
+          }
+        ],
+        "captions": [
+          "Près de Bethléem, des bergers passent la nuit dehors.",
+          "Ils gardent leurs moutons à tour de rôle.",
+          "Ils ne se doutent pas qu’ils seront les premiers invités."
+        ]
+      }
+    ]
+  },
+  "22": {
+    "title": "Une étoile à l’Orient",
+    "melody": "faithful",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "star",
+            "x": 1000,
+            "y": 170,
+            "scale": 0.9,
+            "motion": "sway"
+          },
+          {
+            "name": "redKing",
+            "x": 420,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "bob"
+          },
+          {
+            "name": "greenKing",
+            "x": 590,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "bob"
+          },
+          {
+            "name": "purpleKing",
+            "x": 760,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "bob"
+          },
+          {
+            "name": "camel",
+            "x": 1000,
+            "y": 620,
+            "scale": 1.1,
+            "motion": "still"
+          }
+        ],
+        "captions": [
+          "Très loin, à l’Orient, des mages ont vu se lever une étoile.",
+          "Ils se mettent en route, avec de l’or, de l’encens et de la myrrhe.",
+          "On fêtera leur arrivée à l’Épiphanie, le 6 janvier."
+        ]
+      }
+    ]
+  },
+  "23": {
+    "title": "La veille",
+    "melody": "silent",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "stable",
+            "x": 640,
+            "y": 590,
+            "scale": 1.35,
+            "motion": "still"
+          },
+          {
+            "name": "straw",
+            "x": 640,
+            "y": 610,
+            "scale": 1.3,
+            "motion": "still"
+          },
+          {
+            "name": "manger",
+            "x": 640,
+            "y": 625,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "mary",
+            "x": 500,
+            "y": 620,
+            "scale": 0.95,
+            "motion": "still"
+          },
+          {
+            "name": "joseph",
+            "x": 790,
+            "y": 620,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "star",
+            "x": 640,
+            "y": 90,
+            "scale": 0.7,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Tout est calme. La paille est prête dans la mangeoire.",
+          "Marie et Joseph attendent, ensemble.",
+          "Demain, {name}, la crèche sera complète."
+        ]
+      }
+    ]
+  },
+  "24": {
+    "title": "Jésus est né",
+    "melody": "angels",
+    "shots": [
+      {
+        "backdrop": "hills",
+        "actors": [
+          {
+            "name": "stable",
+            "x": 640,
+            "y": 590,
+            "scale": 1.35,
+            "motion": "still"
+          },
+          {
+            "name": "straw",
+            "x": 640,
+            "y": 610,
+            "scale": 1.3,
+            "motion": "still"
+          },
+          {
+            "name": "mary",
+            "x": 510,
+            "y": 620,
+            "scale": 0.95,
+            "motion": "bob"
+          },
+          {
+            "name": "joseph",
+            "x": 790,
+            "y": 620,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "manger",
+            "x": 640,
+            "y": 632,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "jesus",
+            "x": 640,
+            "y": 633,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "angel",
+            "x": 220,
+            "y": 360,
+            "scale": 0.9,
+            "motion": "float"
+          },
+          {
+            "name": "shepherd",
+            "x": 300,
+            "y": 630,
+            "scale": 1.0,
+            "motion": "still"
+          },
+          {
+            "name": "sheep",
+            "x": 1000,
+            "y": 630,
+            "scale": 1.0,
+            "motion": "bob"
+          },
+          {
+            "name": "star",
+            "x": 640,
+            "y": 80,
+            "scale": 0.9,
+            "motion": "sway"
+          }
+        ],
+        "captions": [
+          "Cette nuit, à Bethléem, Jésus est né.",
+          "Marie l’enveloppe de langes et le couche dans la mangeoire.",
+          "Un ange annonce la nouvelle aux bergers : « N’ayez pas peur ! »",
+          "« Gloire à Dieu, et paix sur la terre ! » chantent les anges."
+        ]
+      }
+    ]
+  }
+}
