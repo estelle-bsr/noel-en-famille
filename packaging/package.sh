@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 version=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)
-name="Calendrier-Avent"
+name="Noel-en-Famille"
 rm -rf dist build
 mkdir -p dist
 

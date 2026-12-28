@@ -194,7 +194,7 @@ function exportBackup() {
   const today = new Date()
   state.settings.nextReminder = planReminder(today, DAYS_AFTER_BACKUP)
   const file = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' })
-  downloadFile(file, `calendrier-avent-${today.toLocaleDateString('sv')}.json`)
+  downloadFile(file, `noel-en-famille-${today.toLocaleDateString('sv')}.json`)
   save('Sauvegarde téléchargée. Rangez ce fichier dans un endroit sûr : il contient les prénoms et les cadeaux.')
 }
 
@@ -220,7 +220,7 @@ async function importBackup() {
   }
   input.value = ''
   if (!imported) {
-    showNotice('Ce fichier n’est pas une sauvegarde du calendrier.')
+    showNotice('Ce fichier n’est pas une sauvegarde de « Noël en famille ».')
     return
   }
   if (!hasData(state)) {

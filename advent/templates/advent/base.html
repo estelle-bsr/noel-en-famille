@@ -5,20 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src blob:; base-uri 'none'; form-action 'none'">
     <meta name="referrer" content="no-referrer">
-    <meta name="description" content="Calendrier de l'Avent éducatif : un exercice par jour, un petit film de Noël à la clé.">
+    <meta name="description" content="Un calendrier de l'Avent éducatif pour les enfants, un carnet de cadeaux et de budget pour les adultes.">
     {% if edition == "web" %}
     <meta property="og:type" content="website">
     <meta property="og:locale" content="fr_FR">
-    <meta property="og:url" content="https://estelle-bsr.github.io/calendrier-avent/">
-    <meta property="og:title" content="Calendrier de l'Avent éducatif">
-    <meta property="og:description" content="Un exercice par jour, un film de Noël à la clé. Côté adultes : cadeaux et budget.">
-    <meta property="og:image" content="https://estelle-bsr.github.io/calendrier-avent/static/images/social-preview.png">
+    <meta property="og:url" content="https://estelle-bsr.github.io/noel-en-famille/">
+    <meta property="og:title" content="Noël en famille">
+    <meta property="og:description" content="Un calendrier de l'Avent éducatif pour les enfants, un carnet de cadeaux et de budget pour les adultes.">
+    <meta property="og:image" content="https://estelle-bsr.github.io/noel-en-famille/static/images/social-preview.png">
     <meta property="og:image:width" content="1280">
     <meta property="og:image:height" content="640">
-    <meta property="og:image:alt" content="Le logo du calendrier et un film : un lutin devant un sapin">
+    <meta property="og:image:alt" content="Noël en famille : un film du calendrier et le tableau de bord des cadeaux">
     <meta name="twitter:card" content="summary_large_image">
     {% endif %}
-    <title>{{ page.title }} — Calendrier de l'Avent</title>
+    <title>{{ page.title }} — Noël en famille</title>
     <link rel="icon" href="static/images/logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="static/css/tokens.css">
     <link rel="stylesheet" href="static/css/themes.css">
@@ -31,16 +31,17 @@
     <header class="top-bar">
       <a class="brand" href="index.html">
         <img src="static/images/logo.svg" alt="" width="36" height="36">
-        Calendrier de l'Avent
+        Noël en famille
       </a>
       <nav aria-label="Navigation principale">
-        {% for link in pages %}{% if link.template != "legal" %}
+        {% for link in pages %}{% if link.template != "legal" and link.template != "home" %}
         <a href="{{ link.file_name }}"{% if link == page %} aria-current="page"{% endif %}>{{ link.title }}</a>
         {% endif %}{% endfor %}
       </nav>
     </header>
     <div id="notice" class="notice" role="status" hidden></div>
     <main id="content">
+      <noscript><p class="panel">Cette page a besoin de JavaScript pour fonctionner.</p></noscript>
       {% block content %}{% endblock %}
     </main>
     <footer>

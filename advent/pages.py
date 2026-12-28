@@ -18,7 +18,8 @@ class Page:
 
 
 PAGES = (
-    Page("calendar", "index.html", "Mon calendrier"),
+    Page("home", "index.html", "Accueil"),
+    Page("calendar", "calendrier.html", "Calendrier"),
     Page("gifts", "cadeaux.html", "Cadeaux"),
     Page("family", "famille.html", "Famille"),
     Page("legal", "informations-legales.html", "Informations légales"),

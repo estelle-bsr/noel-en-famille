@@ -14,7 +14,7 @@ from django.test import SimpleTestCase
 
 from tests.functional.browser import DECEMBER_5, BrowserMixin
 
-SITE_FOLDER = "calendrier-avent"
+SITE_FOLDER = "noel-en-famille"
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -50,7 +50,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
         requests = []
         self.page.on("request", lambda request: requests.append((request.method, request.url)))
         self.create_child("Sacha")
-        self.page.goto(f"{self.address}/index.html")
+        self.page.goto(f"{self.address}/calendrier.html")
         self.page.get_by_text("Le calendrier de Sacha").wait_for()
         for method, url in requests:
             self.assertEqual(method, "GET")
@@ -59,7 +59,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
 
     def test_last_door_opens_the_personalised_film(self):
         """The demonstration ends with the message of Father Christmas."""
-        self.page.goto(f"{self.address}/?demo")
+        self.page.goto(f"{self.address}/calendrier.html?demo")
         self.page.click('.door[data-day="24"]')
         catalog = json.loads((Path(self.folder.name) / SITE_FOLDER / "data" / "exercises.json").read_text("utf-8"))
         questions = [question for bank in catalog["questions"]["english"].values() for question in bank]
@@ -70,7 +70,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
 
     def test_film_is_saved_as_a_video(self):
         """A film is recorded in the browser and downloaded."""
-        self.page.goto(f"{self.address}/?demo")
+        self.page.goto(f"{self.address}/calendrier.html?demo")
         self.page.click('.door[data-day="1"]')
         with self.page.expect_download(timeout=40000) as download:
             self.page.get_by_role("button", name="Enregistrer la vidéo").click()
@@ -143,7 +143,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
             self.page.check(f"#comfort-{option}")
         self.page.click("#child-form button.primary")
         self.page.get_by_text("Le calendrier de Lou est prêt.").wait_for()
-        self.page.goto(f"{self.address}/index.html")
+        self.page.goto(f"{self.address}/calendrier.html")
         self.page.click('.door[data-day="1"]')
         self.page.get_by_text("Question 1 sur 1").wait_for()
         self.assertEqual(self.page.locator("html[data-large-text][data-calm][data-color-blind]").count(), 1)
@@ -152,7 +152,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
         """The reminder comes after a week, and leaves for a day when postponed."""
         self.create_child("Lou")
         self.page.clock.set_system_time(DECEMBER_5 + timedelta(days=8))
-        self.page.goto(f"{self.address}/index.html")
+        self.page.goto(f"{self.address}/calendrier.html")
         reminder = self.page.get_by_text("pensez à télécharger une sauvegarde")
         reminder.wait_for()
         self.page.get_by_role("button", name="Plus tard").click()
@@ -188,7 +188,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
         self.page.check("#comfort-readAloud")
         self.page.click("#child-form button.primary")
         self.page.get_by_text("Le calendrier de Lou est prêt.").wait_for()
-        self.page.goto(f"{self.address}/index.html")
+        self.page.goto(f"{self.address}/calendrier.html")
         self.page.click('.door[data-day="1"]')
         self.page.get_by_role("button", name="Écouter").click()
         spoken_texts = self.page.evaluate("window.spokenTexts")
@@ -206,7 +206,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
         self.page.select_option("#child-finalMessage", "family")
         self.page.click("#child-form button.primary")
         self.page.get_by_text("Le calendrier de Camille est prêt.").wait_for()
-        self.page.goto(f"{self.address}/index.html")
+        self.page.goto(f"{self.address}/calendrier.html")
         self.page.get_by_text("Figures arrivées dans la crèche : 23 sur 24").wait_for()
         self.assertTrue(self.page.locator("#crib-picture").is_visible())
         self.page.click('.door[data-day="1"]')
@@ -221,7 +221,7 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
             self.page.select_option("#child-theme", theme)
             self.page.click("#child-form button.primary")
             self.page.get_by_text("Le calendrier de Camille est prêt.").wait_for()
-            self.page.goto(f"{self.address}/index.html")
+            self.page.goto(f"{self.address}/calendrier.html")
             self.page.locator(".door canvas").first.wait_for()
             backgrounds.add(self.page.eval_on_selector("#board", "board => getComputedStyle(board).backgroundImage"))
         self.assertEqual(len(backgrounds), 7)
@@ -235,3 +235,12 @@ class WebEditionTest(BrowserMixin, SimpleTestCase):
         self.page.get_by_role("heading", name="Bilan de Camille").wait_for()
         self.page.get_by_text("23 cases terminées sur 24").last.wait_for()
         self.assertEqual(self.page.locator("#report-subjects li").count(), 5)
+
+    def test_home_leads_to_both_parts(self):
+        """The example family started from the home page fills the calendar and the gifts."""
+        self.page.goto(f"{self.address}/?demo")
+        self.page.get_by_role("link", name="Ouvrir le calendrier").click()
+        self.page.get_by_text("Le calendrier de Camille").wait_for()
+        self.page.get_by_role("link", name="Noël en famille").click()
+        self.page.get_by_role("link", name="Gérer les cadeaux").click()
+        self.page.get_by_role("heading", name="Mamie").wait_for()

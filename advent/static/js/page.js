@@ -81,7 +81,7 @@ export async function startPage(display) {
   try {
     state = await loadState()
   } catch {
-    showNotice('Le calendrier ne répond plus. Relancez l’application, puis rechargez cette page.')
+    showNotice('L’application ne répond plus. Relancez l’application, puis rechargez cette page.')
     return
   }
   if (isDemo()) {

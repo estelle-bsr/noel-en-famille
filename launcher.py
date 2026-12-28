@@ -5,7 +5,7 @@ import sys
 import webbrowser
 from pathlib import Path
 
-APPLICATION_FOLDER = "calendrier-avent"
+APPLICATION_FOLDER = "noel-en-famille"
 LOCAL_ADDRESS = "127.0.0.1"
 
 
@@ -20,7 +20,7 @@ def find_data_folder() -> Path:
 
 
 def main() -> None:
-    """Prepare the database, start the server on a free port and open the calendar."""
+    """Prepare the database, start the server on a free port and open the home page."""
     os.environ.setdefault("CALENDAR_DATA_DIR", str(find_data_folder()))
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
 
@@ -33,7 +33,7 @@ def main() -> None:
     call_command("migrate", verbosity=0, interactive=False)
     server = create_server(application, host=LOCAL_ADDRESS, port=0)
     address = f"http://{LOCAL_ADDRESS}:{server.effective_port}/"
-    print(f"Le calendrier est ouvert : {address}\nPour quitter, fermez cette fenêtre.", flush=True)
+    print(f"Noël en famille est ouvert : {address}\nPour quitter, fermez cette fenêtre.", flush=True)
     if os.environ.get("CALENDAR_NO_BROWSER") != "1":
         webbrowser.open(address)
     server.run()

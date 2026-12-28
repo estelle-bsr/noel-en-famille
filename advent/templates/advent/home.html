@@ -1,0 +1,37 @@
+{% extends "advent/base.html" %}
+{% block content %}
+<div class="home-heading">
+  <h1>Noël en famille</h1>
+  <p>Des surprises pour les enfants, un Noël bien organisé pour les adultes.</p>
+</div>
+
+<div class="doors">
+  <article class="panel door-card">
+    <canvas id="picture-children" width="1280" height="720" aria-hidden="true"></canvas>
+    <p class="badge">Pour les enfants</p>
+    <h2>Le calendrier de l'Avent</h2>
+    <ul>
+      <li>Un exercice par jour, du CP au CM2</li>
+      <li>Un petit film de Noël à chaque réussite</li>
+      <li>Le 24, un message rien que pour votre enfant</li>
+    </ul>
+    <a class="button primary" href="calendrier.html">Ouvrir le calendrier</a>
+  </article>
+  <article class="panel door-card">
+    <canvas id="picture-adults" width="1280" height="720" aria-hidden="true"></canvas>
+    <p class="badge">Pour les adultes</p>
+    <h2>Les cadeaux et le budget</h2>
+    <ul>
+      <li>Une alerte si vous avez déjà offert ce cadeau</li>
+      <li>Un budget par personne, d'après vos moyennes</li>
+      <li>Vos idées, dans une liste de courses à imprimer</li>
+    </ul>
+    <a class="button primary" href="cadeaux.html">Gérer les cadeaux</a>
+  </article>
+</div>
+
+<div class="actions home-actions">
+  <a class="button" href="?demo">Essayer avec une famille d'exemple</a>
+  <a class="button" href="famille.html#backup">Restaurer une sauvegarde</a>
+</div>
+{% endblock %}

@@ -1,6 +1,6 @@
 # Charte graphique
 
-Identité visuelle du **Calendrier de l'Avent**, déclinée de la charte **Midnight Raspberry & Gold**, en thème clair et sombre selon le réglage du système. Les couleurs de l'interface sont définies une fois, dans [`tokens.css`](../advent/static/css/tokens.css). Celles des films sont dans [`palette.js`](../advent/static/js/film/palette.js).
+Identité visuelle du **Noël en famille**, déclinée de la charte **Midnight Raspberry & Gold**, en thème clair et sombre selon le réglage du système. Les couleurs de l'interface sont définies une fois, dans [`tokens.css`](../advent/static/css/tokens.css). Celles des films sont dans [`palette.js`](../advent/static/js/film/palette.js).
 
 | Thème clair                               | Thème sombre                              | Téléphone                              |
 | ----------------------------------------- | ----------------------------------------- | -------------------------------------- |
@@ -49,7 +49,7 @@ Les deux sont hébergées avec l'application.
 
 ## Logo
 
-<img src="../advent/static/images/logo.svg" alt="Logo du calendrier" width="96">
+<img src="../advent/static/images/logo.svg" alt="Logo de Noël en famille" width="96">
 
 Dessin original : une case ouverte, d'où sort une étincelle dorée, sur le dégradé prune → framboise.
 

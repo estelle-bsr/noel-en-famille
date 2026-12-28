@@ -1,7 +1,5 @@
 {% extends "advent/base.html" %}
 {% block content %}
-<noscript><p class="panel">Le calendrier a besoin de JavaScript pour fonctionner.</p></noscript>
-
 <section id="welcome" class="hero" hidden>
   <canvas id="welcome-picture" width="1280" height="720" aria-hidden="true"></canvas>
   <h1>Un exercice par jour, un film de Noël à la clé</h1>
@@ -9,12 +7,9 @@
     L'étoile du village s'est éteinte. Chaque exercice réussi lui rend une étincelle, et ouvre un petit film.
     Le 24, le père Noël adresse un message à votre enfant.
   </p>
-  <p>Côté adultes : notez les cadeaux offerts et reçus, suivez votre budget et évitez d'offrir deux fois la même chose.</p>
   <div class="actions">
     <a class="button primary" href="famille.html">Créer un calendrier</a>
-    <a class="button on-dark" href="cadeaux.html">Gérer les cadeaux</a>
     <a class="button on-dark" href="?demo">Voir la démonstration</a>
-    <a class="button on-dark" href="famille.html#backup">Restaurer une sauvegarde</a>
   </div>
 </section>
 

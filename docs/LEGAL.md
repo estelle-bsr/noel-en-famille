@@ -39,7 +39,7 @@ Si le dépôt est public, la licence n'empêche pas matériellement la copie. El
 | Polices, scripts                | Hébergés avec l'application : aucune requête vers un autre site                                                              |
 | Hébergement, téléchargement     | GitHub reçoit l'adresse IP, selon sa [déclaration de confidentialité](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement) |
 
-Le calendrier est configuré par un parent, et un surnom suffit. Les noms et les prix saisis dans la page « Cadeaux » relèvent d'un usage strictement personnel. La personne peut tout exporter ou tout effacer depuis la page « Famille ».
+L'application est configurée par un parent, et un surnom suffit. Les noms et les prix saisis dans la page « Cadeaux » relèvent d'un usage strictement personnel. La personne peut tout exporter ou tout effacer depuis la page « Famille ».
 
 Une vidéo ou une sauvegarde contient le prénom de l'enfant et vos messages : réfléchissez avant de la publier.
 

@@ -1,0 +1,65 @@
+/* Home page: two parts of the same size, calendar and gifts. */
+
+/* ========== Heading ========== */
+
+.home-heading {
+  margin: 12px 0 28px;
+  text-align: center;
+}
+
+.home-heading h1 {
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+}
+
+.home-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.15rem;
+}
+
+/* ========== Two parts ========== */
+
+.doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 24px;
+}
+
+.door-card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 12px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.door-card canvas {
+  width: calc(100% + 44px);
+  height: auto;
+  margin: -22px -22px 6px;
+}
+
+.door-card h2 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.door-card p {
+  margin: 0;
+}
+
+.door-card ul {
+  flex: 1;
+  margin: 0 0 8px;
+  padding-left: 20px;
+}
+
+.door-card li {
+  margin: 4px 0;
+}
+
+.home-actions {
+  justify-content: center;
+  margin-top: 28px;
+}

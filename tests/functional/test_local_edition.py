@@ -20,7 +20,7 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
     def test_child_solves_a_door_and_sees_the_film(self):
         """Three right answers open the film, and the progress is kept."""
         self.create_child()
-        self.page.goto(self.address)
+        self.page.goto(f"{self.address}/calendrier.html")
         self.page.locator(".door.available").first.wait_for()
         self.assertEqual(self.page.locator(".door.available").count(), 5)
         self.page.click('.door[data-day="1"]')
@@ -37,7 +37,7 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
     def test_mistake_gives_a_hint_then_the_answer(self):
         """A child is never stuck on a question."""
         self.create_child()
-        self.page.goto(self.address)
+        self.page.goto(f"{self.address}/calendrier.html")
         self.page.click('.door[data-day="1"]')
         for _ in range(2):
             self.page.fill(".answer-form input", "9999")

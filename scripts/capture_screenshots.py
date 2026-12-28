@@ -21,9 +21,9 @@ SPEECH_SECONDS = 14
 def capture_calendar(page: Page, address: str) -> None:
     """Capture the welcome page, the board and an exercise."""
     page.goto(address)
-    page.locator("#welcome").wait_for()
-    page.screenshot(path=SCREENSHOTS / "accueil.png")
-    page.goto(f"{address}?demo")
+    page.get_by_role("heading", name="Noël en famille").wait_for()
+    page.screenshot(path=SCREENSHOTS / "accueil.png", full_page=True)
+    page.goto(f"{address}calendrier.html?demo")
     page.locator(".door canvas").first.wait_for()
     page.screenshot(path=SCREENSHOTS / "calendrier.png", full_page=True)
     page.click('.door[data-day="24"]')
@@ -83,7 +83,7 @@ def capture_parent_pages(page: Page, address: str) -> None:
 
 def capture_comfort(page: Page, address: str) -> None:
     """Capture an exercise with large text and colours for colour blindness."""
-    page.goto(f"{address}?demo")
+    page.goto(f"{address}calendrier.html?demo")
     page.locator(".door canvas").first.wait_for()
     page.evaluate("""() => {
       const state = JSON.parse(sessionStorage.getItem('advent-calendar-demo'))
@@ -107,7 +107,7 @@ def capture_themes(page: Page, address: str) -> None:
         page.locator("#theme-preview").screenshot(path=SCREENSHOTS / f"theme-{theme}.png")
     page.click("#child-form button.primary")
     page.get_by_text("Le calendrier de Camille est prêt.").wait_for()
-    page.goto(f"{address}index.html")
+    page.goto(f"{address}calendrier.html")
     page.locator(".door canvas").first.wait_for()
     page.screenshot(path=SCREENSHOTS / "creche.png", full_page=True)
 
@@ -130,7 +130,7 @@ def main(address: str) -> None:
             ("telephone", {"viewport": PHONE, "color_scheme": "light"}),
         ):
             page = browser.new_context(**options).new_page()
-            page.goto(f"{address}?demo")
+            page.goto(f"{address}calendrier.html?demo")
             page.locator(".door canvas").first.wait_for()
             page.screenshot(path=SCREENSHOTS / f"{name}.png")
         browser.close()

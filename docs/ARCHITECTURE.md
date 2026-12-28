@@ -93,7 +93,7 @@ flowchart LR
 
 **Un document plutôt que des tables.** La base contient un seul document JSON par installation, le même que la sauvegarde téléchargeable. Une sauvegarde passe ainsi d'une édition à l'autre, et la logique n'est écrite qu'une fois, en JavaScript.
 
-**Adresses relatives.** Les pages sont toutes au même niveau et n'utilisent que des adresses relatives. Le site fonctionne donc à la racine comme sous `/calendrier-avent/`.
+**Adresses relatives.** Les pages sont toutes au même niveau et n'utilisent que des adresses relatives. Le site fonctionne donc à la racine comme sous `/noel-en-famille/`.
 
 **Réglages de confort.** Ils sont dans le profil de l'enfant (`comfort.js`). L'affichage suit des attributs sur `<html>`, comme `data-large-text` ; les films les reçoivent avec les goûts de l'enfant. Le mode calme dessine toujours le même instant du film : l'image est fixe, seuls les sous-titres avancent.
 

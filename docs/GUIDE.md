@@ -1,19 +1,19 @@
 # Guide d'utilisation
 
-Ce guide s'adresse aux parents et à toute personne qui prépare le calendrier. Aucune connaissance technique n'est nécessaire.
+Ce guide s'adresse aux parents et à toute personne qui prépare Noël. Aucune connaissance technique n'est nécessaire.
 
 ## 1. Choisir votre édition
 
-- **En ligne** : ouvrez [le calendrier](https://estelle-bsr.github.io/calendrier-avent/). Rien à installer.
-- **À télécharger** : prenez le fichier de votre système sur la page [Releases](../../../releases/latest). Le calendrier fonctionne ensuite sans Internet.
+- **En ligne** : ouvrez [Noël en famille](https://estelle-bsr.github.io/noel-en-famille/). Rien à installer.
+- **À télécharger** : prenez le fichier de votre système sur la page [Releases](../../../releases/latest). L'application fonctionne ensuite sans Internet.
 
 | Votre ordinateur  | Fichier à prendre      | Ensuite                                                                   |
 | ----------------- | ---------------------- | ------------------------------------------------------------------------- |
-| Windows           | `-windows.zip`         | Décompressez le dossier, puis ouvrez `Calendrier-Avent.exe`               |
-| Mac               | `-macos.tar.gz`        | Décompressez, puis ouvrez `Calendrier-Avent`                              |
-| Linux 64 bits     | `-linux-x64.tar.gz`    | Décompressez, puis lancez `./Calendrier-Avent` dans un terminal           |
+| Windows           | `-windows.zip`         | Décompressez le dossier, puis ouvrez `Noel-en-Famille.exe`               |
+| Mac               | `-macos.tar.gz`        | Décompressez, puis ouvrez `Noel-en-Famille`                              |
+| Linux 64 bits     | `-linux-x64.tar.gz`    | Décompressez, puis lancez `./Noel-en-Famille` dans un terminal           |
 
-Une petite fenêtre de texte s'affiche et le calendrier s'ouvre dans votre navigateur. **Gardez cette fenêtre ouverte** ; fermez-la pour quitter.
+Une petite fenêtre de texte s'affiche et l'accueil s'ouvre dans votre navigateur. **Gardez cette fenêtre ouverte** ; fermez-la pour quitter.
 
 ### Un avertissement s'affiche ?
 
@@ -22,11 +22,18 @@ C'est normal au premier lancement : l'application n'a pas de certificat payant.
 - **Windows** : cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
 - **Mac** : ouvrez « Réglages Système », « Confidentialité et sécurité », puis cliquez sur « Ouvrir quand même ».
 
-## 2. Créer le calendrier d'un enfant
+### L'accueil
 
 ![Accueil](screenshots/accueil.png)
 
-Cliquez sur « Créer un calendrier ». Un surnom suffit : le vrai prénom n'est pas nécessaire.
+L'accueil mène aux deux parties. Elles sont indépendantes : vous pouvez n'utiliser que celle qui vous intéresse.
+
+- **Pour les enfants** : le calendrier, parties 2 à 4 de ce guide.
+- **Pour les adultes** : les cadeaux et le budget, [partie 5](#5-les-cadeaux-et-le-budget).
+
+## 2. Créer le calendrier d'un enfant
+
+Ouvrez « Calendrier », puis cliquez sur « Créer un calendrier ». Un surnom suffit : le vrai prénom n'est pas nécessaire.
 
 ![Page Famille](screenshots/famille.png)
 
@@ -191,15 +198,15 @@ Chaque exercice terminé et chaque cadeau noté sont enregistrés aussitôt. Un 
 | Édition       | Emplacement                                                       |
 | ------------- | ----------------------------------------------------------------- |
 | En ligne      | Stockage de ce navigateur, sur cet appareil                       |
-| Windows       | `%LOCALAPPDATA%\calendrier-avent`                                 |
-| Mac           | `~/Library/Application Support/calendrier-avent`                  |
-| Linux         | `~/.local/share/calendrier-avent`                                 |
+| Windows       | `%LOCALAPPDATA%\noel-en-famille`                                 |
+| Mac           | `~/Library/Application Support/noel-en-famille`                  |
+| Linux         | `~/.local/share/noel-en-famille`                                 |
 
 ### Faire une sauvegarde
 
 ![Sauvegarde](screenshots/sauvegarde.png)
 
-Dans « Famille », cliquez sur « Télécharger une sauvegarde ». Vous obtenez un fichier `calendrier-avent-2026-12-05.json`. Gardez-le ailleurs que sur l'appareil, par exemple sur une clé USB. Il contient les prénoms, les cadeaux, les budgets et les codes : ne le partagez pas.
+Dans « Famille », cliquez sur « Télécharger une sauvegarde ». Vous obtenez un fichier `noel-en-famille-2026-12-05.json`. Gardez-le ailleurs que sur l'appareil, par exemple sur une clé USB. Il contient les prénoms, les cadeaux, les budgets et les codes : ne le partagez pas.
 
 Un rappel s'affiche une semaine après la dernière sauvegarde. « Plus tard » le repousse d'un jour.
 
@@ -207,7 +214,7 @@ Un rappel s'affiche une semaine après la dernière sauvegarde. « Plus tard » 
 
 La marche à suivre est la même après une panne, sur un nouvel appareil, ou pour passer d'une édition à l'autre :
 
-1. Ouvrez le calendrier, en ligne ou téléchargé.
+1. Ouvrez l'application, en ligne ou téléchargée.
 2. Cliquez sur « Restaurer une sauvegarde », à l'accueil ou dans « Famille ».
 3. Choisissez le fichier `.json`. Il ne s'ouvre pas par un double-clic.
 4. Si des données existent déjà, confirmez leur remplacement.
@@ -221,7 +228,7 @@ Pour installer une **nouvelle version** de l'application, remplacez simplement s
 | Clic sur « Tout effacer »                                        | Oui      | Oui         |
 | Données du navigateur effacées                                   | Oui      | Non         |
 | Fenêtre de navigation privée fermée                              | Oui      | Non         |
-| Safari utilisé plusieurs jours sans ouvrir le calendrier         | Oui      | Non         |
+| Safari utilisé plusieurs jours sans ouvrir le site         | Oui      | Non         |
 | Appareil réinitialisé, perdu ou en panne                         | Oui      | Oui         |
 | Dossier de données supprimé                                      | Sans objet | Oui       |
 
@@ -235,7 +242,7 @@ Un compte obligerait à envoyer les prénoms, les progrès et les réglages des 
 
 | Problème                                   | Solution                                                                 |
 | ------------------------------------------ | ------------------------------------------------------------------------ |
-| « Le calendrier ne répond plus »           | La fenêtre de texte a été fermée : relancez l'application                |
+| « L'application ne répond plus »           | La fenêtre de texte a été fermée : relancez l'application                |
 | Aucune case ne s'ouvre                     | Hors décembre, choisissez le rythme « L'une après l'autre »              |
 | Code des parents oublié                    | Cliquez sur « Code oublié ? » ([détails](#changer-ou-réinitialiser-le-code)) |
 | Mes données ont disparu                    | Restaurez votre dernière sauvegarde ([détails](#retrouver-vos-données))  |

@@ -1,43 +1,50 @@
-<img src="advent/static/images/logo.svg" alt="Logo du calendrier : une porte ouverte sur une étoile dorée" width="96">
+<img src="advent/static/images/logo.svg" alt="Logo de Noël en famille : une porte ouverte sur une étoile dorée" width="96">
 
-# Calendrier de l'Avent éducatif
+# Noël en famille
 
 [![Vérifications](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
-**▶ [Ouvrir le calendrier](https://estelle-bsr.github.io/calendrier-avent/)** · **[Voir la démonstration](https://estelle-bsr.github.io/calendrier-avent/?demo)** · **[Télécharger pour Windows, macOS ou Linux](../../releases/latest)**
+**▶ [Ouvrir l'application](https://estelle-bsr.github.io/noel-en-famille/)** · **[Essayer avec une famille d'exemple](https://estelle-bsr.github.io/noel-en-famille/?demo)** · **[Télécharger pour Windows, macOS ou Linux](../../releases/latest)**
 
-**Un exercice par jour, un film de Noël à la clé.** Chaque exercice réussi rend une étincelle à l'étoile du village et ouvre un petit film animé. Le 24, le père Noël adresse à l'enfant un message personnalisé, que vous pouvez enregistrer en vidéo.
+**Des surprises pour les enfants, un Noël bien organisé pour les adultes.** Une seule application réunit un calendrier de l'Avent éducatif et un carnet de cadeaux avec budget.
 
-**Côté adultes, ne plus offrir deux fois la même chose et tenir son budget.** Vous notez les cadeaux offerts et reçus. L'application vous prévient : « Vous avez déjà offert « Une écharpe en laine » à Mamie en 2024 ». Elle calcule aussi vos moyennes et suit votre budget par personne.
+| 🎄 Pour les enfants : le calendrier | 🎁 Pour les adultes : les cadeaux et le budget |
+| --- | --- |
+| ![Le calendrier](docs/screenshots/calendrier.png) | ![Le tableau de bord des cadeaux](docs/screenshots/cadeaux.png) |
+| Un exercice par jour ouvre un petit film de Noël. Le 24, le père Noël adresse à l'enfant un message personnalisé. | « Vous avez déjà offert « Une écharpe en laine » à Mamie en 2024. » Plus de cadeau en double, et un budget suivi par personne. |
 
 Projet personnel de portfolio, réalisé par Estelle BOISSERIE en Python, Django et JavaScript. Distribué sous licence **PolyForm Noncommercial** (voir [Licence et mentions légales](#licence-et-mentions-légales)).
 
-![Le calendrier](docs/screenshots/calendrier.png)
+## Pour les enfants : le calendrier de l'Avent
 
-## Ce que fait l'application
-
-| Partie                    | Contenu                                                                                                                     |
-| ------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Partie | Contenu |
+| --- | --- |
 | **Exercices**             | 482 questions du CP au CM2 : mathématiques, français, logique, anglais, découverte du monde. Un indice, puis l'explication  |
 | **Niveau adapté**         | Un sans-faute monte d'un niveau dans la matière, une difficulté le baisse, d'une classe au plus                             |
 | **Films**                 | 23 épisodes d'une même histoire, avec le prénom, la couleur et les goûts de l'enfant                                        |
 | **Huit thèmes**           | Noël classique, Nativité, pirates des glaces, petites créatures, royaume des neiges, chiots, super-héros, forêt enchantée |
 | **Message du père Noël**  | Résultats, matière la plus brillante, réussite de l'année et mot de la famille, enregistrable en vidéo                      |
-| **Mémoire des cadeaux**   | Alerte pendant la saisie, même si le cadeau est écrit autrement (« echarpes laine »)                                        |
-| **Budget de Noël**        | Budget par personne et par année, moyennes passées, comparaison entre cadeaux offerts et reçus, alerte de dépassement |
-| **Pour les parents**      | Bilan par matière et liste de courses, à lire ou à imprimer |
 | **Confort**               | Lecture à voix haute, texte agrandi, mode calme, couleurs pour le daltonisme, niveau par matière                             |
-| **Famille**               | Un calendrier par enfant, code des parents, sauvegarde à télécharger et à restaurer                                          |
 
-| Exercice                                  | Message du père Noël                           | Alerte cadeau                                  |
-| ----------------------------------------- | ---------------------------------------------- | ---------------------------------------------- |
-| ![Exercice](docs/screenshots/exercice.png) | ![Père Noël](docs/screenshots/pere-noel.png)   | ![Alerte](docs/screenshots/alerte-cadeau.png)  |
+| Exercice | Message du père Noël |
+| --- | --- |
+| ![Exercice](docs/screenshots/exercice.png) | ![Père Noël](docs/screenshots/pere-noel.png) |
+| **Thème « Royaume des neiges »** | **Thème « La Nativité »** |
+| ![Royaume des neiges](docs/screenshots/theme-kingdom.png) | ![Nativité](docs/screenshots/theme-nativity.png) |
 
-| Royaume des neiges | Super-héros de l'hiver | La Nativité |
-| ------------------ | ---------------------- | ----------- |
-| ![Royaume des neiges](docs/screenshots/theme-kingdom.png) | ![Super-héros](docs/screenshots/theme-heroes.png) | ![Nativité](docs/screenshots/theme-nativity.png) |
+## Pour les adultes : les cadeaux et le budget
 
-![Tableau de bord des cadeaux](docs/screenshots/cadeaux.png)
+| Partie | Contenu |
+| --- | --- |
+| **Mémoire des cadeaux**   | Alerte pendant la saisie, même si le cadeau est écrit autrement (« echarpes laine »)                                        |
+| **Tableau de bord** | Une carte par personne : « À trouver », « Idée » ou « Prêt », avec les cadeaux offerts et reçus |
+| **Budget de Noël**        | Budget par personne et par année, moyennes passées, comparaison entre cadeaux offerts et reçus, alerte de dépassement |
+| **Liste de courses** | Idées de l'année et prix, à lire en magasin ou à imprimer |
+| **Suivi de l'enfant** | Bilan par matière, code des parents, un calendrier par enfant |
+
+| Alerte cadeau | Liste de courses | Bilan par matière |
+| --- | --- | --- |
+| ![Alerte](docs/screenshots/alerte-cadeau.png) | ![Liste de courses](docs/screenshots/liste-courses.png) | ![Bilan](docs/screenshots/bilan.png) |
 
 ## Deux éditions, une seule interface
 
@@ -57,7 +64,7 @@ GitHub Pages n'exécute pas de Python : Django y sert à produire le site. Dans 
 python -m venv .venv
 source .venv/bin/activate            # sous Windows : .venv\Scripts\activate
 pip install -r requirements-dev.txt
-python launcher.py                   # prépare la base et ouvre le calendrier
+python launcher.py                   # prépare la base et ouvre l'application
 ```
 
 | Commande                          | Effet                                                                       |
@@ -76,7 +83,7 @@ Les tests dans un navigateur demandent `playwright install chromium`, une seule 
 
 | Pour…                                    | Document                                             |
 | ---------------------------------------- | ---------------------------------------------------- |
-| Utiliser le calendrier en famille        | [docs/GUIDE.md](docs/GUIDE.md)                       |
+| Utiliser l'application en famille        | [docs/GUIDE.md](docs/GUIDE.md)                       |
 | Comprendre l'identité visuelle           | [docs/CHARTE-GRAPHIQUE.md](docs/CHARTE-GRAPHIQUE.md) |
 | Connaître le cadre juridique             | [docs/LEGAL.md](docs/LEGAL.md)                       |
 | Reprendre ou faire évoluer le code       | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)         |
