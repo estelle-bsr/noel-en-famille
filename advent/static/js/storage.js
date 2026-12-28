@@ -8,6 +8,7 @@ const DEMO_KEY = 'advent-calendar-demo'
 const SERVER_ADDRESS = 'api/state'
 
 let lastServerSave = Promise.resolve()
+let pendingSaveCount = 0
 
 /**
  * Tells whether the example family is displayed: nothing is then saved for good.
@@ -53,6 +54,22 @@ async function callServer(method, state) {
 }
 
 /**
+ * Changes the data of the local server, one request at a time: an older state must never overwrite a newer one.
+ * @param {string} method HTTP method.
+ * @param {object} [state] Data to send.
+ * @returns {Promise<void>} Settled once the server has answered.
+ */
+async function changeServerData(method, state) {
+  pendingSaveCount += 1
+  lastServerSave = lastServerSave.catch(() => {}).then(() => callServer(method, state))
+  try {
+    await lastServerSave
+  } finally {
+    pendingSaveCount -= 1
+  }
+}
+
+/**
  * Reads the text saved in the browser, ignoring anything that is not JSON.
  * @param {Storage} storage Browser storage to read.
  * @param {string} key Key to read.
@@ -87,11 +104,8 @@ export async function loadState() {
  */
 export async function saveState(state) {
   if (isDemo()) sessionStorage.setItem(DEMO_KEY, JSON.stringify(state))
-  else if (isLocalEdition()) {
-    // One request at a time: an older state must never overwrite a newer one.
-    lastServerSave = lastServerSave.catch(() => {}).then(() => callServer('PUT', state))
-    await lastServerSave
-  } else localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
+  else if (isLocalEdition()) await changeServerData('PUT', state)
+  else localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
 }
 
 /**
@@ -100,6 +114,11 @@ export async function saveState(state) {
  */
 export async function eraseState() {
   if (isDemo()) sessionStorage.removeItem(DEMO_KEY)
-  else if (isLocalEdition()) await callServer('DELETE')
+  else if (isLocalEdition()) await changeServerData('DELETE')
   else localStorage.removeItem(STORAGE_KEY)
 }
+
+// The browser asks for a confirmation when the page is left before the end of a save.
+addEventListener('beforeunload', (event) => {
+  if (pendingSaveCount > 0) event.preventDefault()
+})

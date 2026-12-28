@@ -29,7 +29,7 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
             self.answer_question(catalog)
         self.page.locator(".film canvas").wait_for()
         self.page.click("#door-close")
-        self.page.reload()
+        self.reload_once_saved()
         self.page.locator('.door.finished[data-day="1"]').wait_for()
         season = FamilyState.load()["children"][0]["seasons"]["2026"]
         self.assertEqual((season["1"]["finished"], season["1"]["score"]), (True, 3))
@@ -50,7 +50,7 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
         """The alert appears while typing, and disappears for someone else."""
         self.page.goto(f"{self.address}/cadeaux.html")
         self.record_gift("offered", "Mamie", "Une écharpe en laine", "2024")
-        self.page.reload()
+        self.reload_once_saved()
         self.page.get_by_role("button", name="Ajouter un cadeau pour Mamie").click()
         self.assertEqual(self.page.input_value("#gift-person"), "Mamie")
         self.page.fill("#gift-label", "echarpe laine")
@@ -70,7 +70,7 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
         self.page.fill("#budget-total", "50")
         self.page.keyboard.press("Tab")
         self.page.locator("#summary-remaining").get_by_text("Reste 50 €").wait_for()
-        self.page.reload()
+        self.reload_once_saved()
         self.record_gift("offered", "Mamie", "Un vase", price="20")
         self.page.locator(".person-card").get_by_text("Reste 15 €").wait_for()
         self.page.locator("#summary-remaining").get_by_text("Reste 30 €").wait_for()
@@ -78,6 +78,20 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
         self.page.fill("#gift-label", "Un livre")
         self.page.fill("#gift-price", "25")
         self.page.locator("#gift-alert").get_by_text("vous dépassez de 10 € votre budget pour Mamie").wait_for()
+
+    def test_page_is_not_left_during_a_save(self):
+        """The browser warns while a save is in progress, and nothing typed before it ends is lost."""
+        self.page.goto(f"{self.address}/cadeaux.html")
+        requests = []
+        self.page.route("**/api/state", requests.append, times=1)
+        with self.page.expect_request("**/api/state"):
+            self.record_gift("idea", "Papi", "Un vase")
+        self.record_gift("idea", "Papi", "Des gants")
+        self.assertFalse(self.can_leave())
+        requests[0].continue_()
+        self.reload_once_saved()
+        self.page.locator(".gift-line").get_by_text("Des gants").wait_for()
+        self.assertEqual(self.page.locator(".gift-line").count(), 2)
 
     def test_gift_goes_from_idea_to_offered_then_away(self):
         """The card follows the gift, which is opened by a click on its name."""
@@ -119,7 +133,7 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
         self.page.get_by_text("Cette personne a déjà une carte.").wait_for()
         self.page.click("#person-submit")
         self.page.locator("#person-dialog").wait_for(state="hidden")
-        self.page.reload()
+        self.reload_once_saved()
         self.page.locator(".person-card").first.wait_for()
         self.assertEqual(self.page.locator(".person-card h3").all_inner_texts(), ["Mamie"])
         self.assertEqual(self.page.locator(".gift-line").count(), 2)
@@ -130,7 +144,7 @@ class LocalEditionTest(BrowserMixin, StaticLiveServerTestCase):
         self.record_gift("idea", "Papi", "Un vase")
         self.assertEqual(self.page.get_by_role("button", name="Garder pour").count(), 0)
         self.page.clock.set_system_time(datetime(2026, 12, 28, 10))
-        self.page.reload()
+        self.reload_once_saved()
         self.page.get_by_role("button", name="Garder pour 2027").click()
         self.page.locator(".badge.missing").wait_for()
         self.page.select_option("#gift-season", "2027")

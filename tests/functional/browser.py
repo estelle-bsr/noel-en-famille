@@ -9,6 +9,8 @@ from playwright.sync_api import sync_playwright
 os.environ["DJANGO_ALLOW_ASYNC_UNSAFE"] = "true"
 
 DECEMBER_5 = datetime(2026, 12, 5, 10)
+SAVE_CHECKS = 160
+SAVE_CHECK_DELAY = 50
 
 
 class BrowserMixin:
@@ -40,6 +42,25 @@ class BrowserMixin:
         self.page.on("pageerror", lambda error: self.errors.append(str(error)))
         self.page.on("console", lambda message: message.type == "error" and self.errors.append(message.text))
         self.addCleanup(lambda: self.assertEqual(self.errors, []))
+        # A late save must not reach the database of the next test.
+        self.addCleanup(self.wait_until_saved)
+
+    def can_leave(self):
+        """Tell whether the page can be left without the warning about a save in progress."""
+        return self.page.evaluate("dispatchEvent(new Event('beforeunload', { cancelable: true }))")
+
+    def wait_until_saved(self):
+        """Wait for the end of the saves in progress."""
+        for _ in range(SAVE_CHECKS):
+            if self.can_leave():
+                return
+            self.page.wait_for_timeout(SAVE_CHECK_DELAY)
+        self.fail("The data is still not saved.")
+
+    def reload_once_saved(self):
+        """Wait until everything is saved, then reload the page."""
+        self.wait_until_saved()
+        self.page.reload()
 
     def create_child(self, name="Zoé"):
         """Create a child from the family page."""

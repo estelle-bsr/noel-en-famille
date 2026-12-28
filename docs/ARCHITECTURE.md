@@ -82,6 +82,8 @@ flowchart LR
 
 **Enregistrement vidéo.** Le `canvas` et la musique alimentent un `MediaRecorder`. Tout se passe sur l'appareil. Le format est MP4 si le navigateur sait l'écrire, sinon WebM.
 
+**Enregistrement en cours.** Dans l'édition à télécharger, les demandes partent une par une vers le serveur local. Si la page est quittée avant la fin, le navigateur demande une confirmation.
+
 **Pas de base de données en ligne : un choix.** Une base partagée demanderait un serveur, donc des comptes, un hébergement payant et la responsabilité de données d'enfants. Le projet s'en passe, au prix d'une limite : pas de synchronisation entre appareils. Une base **sans serveur** existe en revanche, et le projet en utilise une :
 
 | Solution          | Serveur | Usage dans le projet                                                             |
