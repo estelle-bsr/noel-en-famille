@@ -76,6 +76,7 @@ python launcher.py                   # prépare la base et ouvre l'application
 | `python manage.py export_site site` | Produit le site statique dans `site/`                                     |
 | `npm install && npm run check`    | Mise en forme, analyse et tests du JavaScript                               |
 | `packaging/package.sh`            | Crée l'application du système courant, dans `dist/`                         |
+| `packaging/check.sh` | Lance l'application créée et vérifie qu'elle répond |
 
 Les tests dans un navigateur demandent `playwright install chromium`, une seule fois.
 

@@ -135,4 +135,4 @@ Pour utiliser un Chromium déjà installé : `CHROMIUM_PATH=/usr/bin/chromium py
 
 ## Publication
 
-`ci.yml` lance toutes les vérifications. Sur `main`, il publie ensuite l'édition en ligne. Une étiquette `v1.0.0` construit les applications sur Windows, macOS et Linux, car PyInstaller ne produit que pour le système sur lequel il tourne.
+`ci.yml` lance toutes les vérifications. Sur `main`, il publie ensuite l'édition en ligne. Une étiquette `v1.0.0` construit les applications sur Windows, macOS et Linux, car PyInstaller ne produit que pour le système sur lequel il tourne. Chaque application est lancée et interrogée avant d'être publiée. Le bouton « Run workflow » fait le même essai sans rien publier.
