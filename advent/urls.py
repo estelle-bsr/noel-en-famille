@@ -10,4 +10,5 @@ urlpatterns = [
     *(path(page.file_name, views.show_page, {"page": page}) for page in PAGES),
     path("data/exercises.json", views.show_exercises),
     path("api/state", views.family_state),
+    path("api/quit", views.quit_application),
 ]

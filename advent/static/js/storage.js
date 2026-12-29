@@ -5,7 +5,8 @@ import { createDemoState } from './core/demo.js'
 
 const STORAGE_KEY = 'advent-calendar'
 const DEMO_KEY = 'advent-calendar-demo'
-const SERVER_ADDRESS = 'api/state'
+const STATE_ADDRESS = 'api/state'
+const QUIT_ADDRESS = 'api/quit'
 
 let lastServerSave = Promise.resolve()
 let pendingSaveCount = 0
@@ -43,12 +44,13 @@ export function stopDemo() {
  * Sends a request to the local server.
  * @param {string} method HTTP method.
  * @param {object} [state] Data to send.
+ * @param {string} [address] Address of the request.
  * @returns {Promise<Response>} Successful answer of the server.
  */
-async function callServer(method, state) {
+async function callServer(method, state, address = STATE_ADDRESS) {
   const token = document.cookie.match(/csrftoken=([^;]+)/)?.[1] ?? ''
   const headers = { 'Content-Type': 'application/json', 'X-CSRFToken': token }
-  const response = await fetch(SERVER_ADDRESS, { method, headers, body: state && JSON.stringify(state) })
+  const response = await fetch(address, { method, headers, body: state && JSON.stringify(state) })
   if (!response.ok) throw new Error(`The server answered ${response.status}`)
   return response
 }
@@ -116,6 +118,15 @@ export async function eraseState() {
   if (isDemo()) sessionStorage.removeItem(DEMO_KEY)
   else if (isLocalEdition()) await changeServerData('DELETE')
   else localStorage.removeItem(STORAGE_KEY)
+}
+
+/**
+ * Stops the downloaded edition, once everything is saved.
+ * @returns {Promise<void>} Settled once the server has agreed to stop.
+ */
+export async function quitApplication() {
+  await lastServerSave.catch(() => {})
+  await callServer('POST', undefined, QUIT_ADDRESS)
 }
 
 // The browser asks for a confirmation when the page is left before the end of a save.

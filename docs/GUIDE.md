@@ -11,9 +11,11 @@ Ce guide s'adresse aux parents et à toute personne qui prépare Noël. Aucune c
 | ----------------- | ---------------------- | ------------------------------------------------------------------------- |
 | Windows           | `-windows.zip`         | Décompressez le dossier, puis ouvrez `Noel-en-Famille.exe`               |
 | Mac               | `-macos.tar.gz`        | Décompressez, puis ouvrez `Noel-en-Famille`                              |
-| Linux 64 bits     | `-linux-x64.tar.gz`    | Décompressez, puis lancez `./Noel-en-Famille` dans un terminal           |
+| Linux 64 bits     | `-linux-x64.tar.gz`    | Décompressez, puis ouvrez `Noel-en-Famille`           |
 
-Une petite fenêtre de texte s'affiche et l'accueil s'ouvre dans votre navigateur. **Gardez cette fenêtre ouverte** ; fermez-la pour quitter.
+L'accueil s'ouvre dans votre navigateur. Sur Windows et Mac, une petite fenêtre de texte s'affiche aussi : **gardez-la ouverte**.
+
+Pour quitter, cliquez sur « Quitter l'application » à l'accueil. Fermer l'onglet ne suffit pas, mais ouvrir de nouveau l'application vous ramène à celle qui tourne déjà. Quittez-la avant d'installer une nouvelle version.
 
 ### Un avertissement s'affiche ?
 
@@ -242,7 +244,7 @@ Un compte obligerait à envoyer les prénoms, les progrès et les réglages des 
 
 | Problème                                   | Solution                                                                 |
 | ------------------------------------------ | ------------------------------------------------------------------------ |
-| « L'application ne répond plus »           | La fenêtre de texte a été fermée : relancez l'application                |
+| « L'application ne répond plus »           | L'application a été fermée : relancez-la                |
 | Aucune case ne s'ouvre                     | Hors décembre, choisissez le rythme « L'une après l'autre »              |
 | Code des parents oublié                    | Cliquez sur « Code oublié ? » ([détails](#changer-ou-réinitialiser-le-code)) |
 | Mes données ont disparu                    | Restaurez votre dernière sauvegarde ([détails](#retrouver-vos-données))  |

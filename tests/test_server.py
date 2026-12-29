@@ -1,6 +1,7 @@
 """Local server: pages, saved data and protections."""
 
 import json
+from unittest.mock import patch
 
 from django.test import Client, TestCase
 
@@ -74,3 +75,16 @@ class FamilyStateTest(TestCase):
         """A foreign domain pointed at this computer gets no data."""
         response = self.client.get(STATE_ADDRESS, headers={"host": "attacker.example"})
         self.assertEqual(response.status_code, 400)
+
+
+class QuitTest(TestCase):
+    """End of the application."""
+
+    @patch("advent.views.Timer")
+    def test_only_the_pages_can_stop_the_server(self, timer):
+        """A plain link or another site cannot close the application."""
+        self.assertEqual(self.client.get("/api/quit").status_code, 405)
+        self.assertEqual(Client(enforce_csrf_checks=True).post("/api/quit").status_code, 403)
+        timer.assert_not_called()
+        self.assertEqual(self.client.post("/api/quit").status_code, 204)
+        timer.return_value.start.assert_called_once()

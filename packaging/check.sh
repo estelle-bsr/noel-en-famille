@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Starts the application created by package.sh, and checks that it serves its pages.
+# Starts the application created by package.sh, checks that it serves its pages, then quits it.
 # Usage: packaging/check.sh, after packaging/package.sh.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -22,3 +22,8 @@ for page in "" calendrier.html cadeaux.html data/exercises.json static/images/lo
   curl --fail --silent --show-error --output /dev/null "$address$page"
   echo "OK /$page"
 done
+
+token=$(curl --fail --silent --dump-header - --output /dev/null "$address" | sed -n 's/.*csrftoken=\([^;]*\).*/\1/p')
+curl --fail --silent --show-error --request POST --cookie "csrftoken=$token" --header "X-CSRFToken: $token" "${address}api/quit"
+wait "$application"
+echo "OK quit"

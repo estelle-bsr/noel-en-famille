@@ -33,5 +33,8 @@
 <div class="actions home-actions">
   <a class="button" href="?demo">Essayer avec une famille d'exemple</a>
   <a class="button" href="famille.html#backup">Restaurer une sauvegarde</a>
+  {% if edition == "local" %}
+  <button id="quit" type="button" class="button">Quitter l'application</button>
+  {% endif %}
 </div>
 {% endblock %}
